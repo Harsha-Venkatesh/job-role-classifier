@@ -17,7 +17,7 @@ Scope history: salary prediction was dropped (company pay level explained most o
 5. **Model** (`code/model.py`). TF-IDF with 1 to 2 grams, min_df 2, English stop words, sublinear tf. Compared reducers (none, chi2, SVD) and classifiers (logistic regression, linear SVM, naive Bayes, random forest) at vocab 300 and 3000.
    **Evaluation is 5-fold GroupKFold by company**, so the model is always tested on companies it never saw. This matters because postings from one company share boilerplate. Main metric is macro-F1 because classes are imbalanced (software is 50%).
 6. **Final model** (`code/final_eval_export.py`). TF-IDF 3,000 terms plus logistic regression (C=5, balanced class weights). It is trained on all data and exported to `web/model.json` (vocabulary, idf, coefficients, intercepts).
-7. **Web demo** (`web/`). `model.js` re-implements the sklearn tokenizer, stop-word removal, bigrams, sublinear tf, idf, L2 norm and softmax in JavaScript. It matched Python to within 0.00005 on 25 test postings. GitHub Pages is static, so the model runs in the browser.
+7. **Web demo** (`web/`). The main tab is the skills advisor (`advisor.js`, `advisor.json`, `postings.json`, built by `code/export_advisor.py`): the user picks skills and years, the advisor model ranks roles, curated job titles are suggested, and real postings are ranked by IDF-weighted skill overlap with the missing skills shown. The second tab is the text classifier below. `model.js` re-implements the sklearn tokenizer, stop-word removal, bigrams, sublinear tf, idf, L2 norm and softmax in JavaScript. It matched Python to within 0.00005 on 25 test postings. GitHub Pages is static, so the model runs in the browser.
 8. **Advisor** (`code/advisor.py`). Logistic regression on skill flags plus years of experience. Gives top-3 roles for a skills list. Macro-F1 0.475, true role in top 3 for 90% of postings (majority baseline 74%).
 
 ## Results (company-held-out CV)
@@ -52,7 +52,8 @@ Biggest confusions (`results/confusion_matrix.csv`, `results/errors.csv`):
 Hand-label a few hundred postings for a clean test set. Add more companies. Try a small transformer encoder. Fix devops with better rules or more data.
 
 ## Demo script (2 minutes)
-1. Open the live site. Click "Example: software", then Classify. Point out the probability bars and the "words pushing toward this role" chips.
+1. Open the live site. Click "Try: ML person", then "Try: infra" and "Try: designer". Show the best-fit role, the titles to search and the missing skills on each posting. Then open the "Check a job description" tab, paste a posting and classify it.
+1b. (old script) Click "Example: software", then Classify. Point out the probability bars and the "words pushing toward this role" chips.
 2. Click "Example: devops" and "Example: design" to show it changes.
 3. Paste a real posting from a company site that is not in our data. Show the result.
 4. Show a failure on purpose: paste a backend job that mentions Kubernetes heavily and explain the devops confusion.

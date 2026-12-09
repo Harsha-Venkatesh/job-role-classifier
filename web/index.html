@@ -1,50 +1,115 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Job Role Classifier</title>
+<title>What roles fit my skills?</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap">
 <style>
-:root{--navy:#0F1B2D;--cream:#F6F5F1;--amber:#E9A23B}
+:root{--navy:#0F1B2D;--cream:#F6F5F1;--amber:#E9A23B;--ink:#3A4558;--line:#D9D5C6;--card:#fff}
 *{box-sizing:border-box}body{margin:0;font-family:"DM Sans",system-ui,sans-serif;background:var(--cream);color:var(--navy)}
-header{background:var(--navy);color:var(--cream);padding:28px 20px}header h1{margin:0 0 6px;font-size:26px}header p{margin:0;opacity:.8;max-width:720px}
-main{max-width:860px;margin:0 auto;padding:24px 20px 60px}
-textarea{width:100%;height:210px;padding:14px;border:1px solid #cfcab9;border-radius:10px;font:15px/1.5 inherit;background:#fff;color:var(--navy)}
-.row{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}
-button{border:0;border-radius:8px;padding:10px 16px;font:600 14px inherit;cursor:pointer}
-.go{background:var(--amber);color:var(--navy)}.ex{background:#e6e2d3;color:var(--navy)}
-.bar{display:grid;grid-template-columns:90px 1fr 56px;gap:10px;align-items:center;margin:8px 0}
-.track{background:#e6e2d3;border-radius:6px;height:20px;overflow:hidden}.fill{height:100%;background:#9fb0c8;transition:width .3s}
-.bar.top .fill{background:var(--amber)}.bar.top b{font-weight:700}
-#result{margin-top:22px;display:none}h2{font-size:20px;margin:0 0 8px}.chip{display:inline-block;background:#fff;border:1px solid #cfcab9;border-radius:99px;padding:3px 10px;margin:3px 4px 0 0;font-size:13px}
-.note{font-size:13px;opacity:.7;margin-top:30px}
+header{background:var(--navy);color:var(--cream);padding:30px 24px 26px}
+header h1{margin:0 0 8px;font-size:30px}header p{margin:0;opacity:.8;max-width:680px;line-height:1.5}
+.tabs{max-width:1100px;margin:18px auto 0;padding:0 24px;display:flex;gap:6px}
+.tab{background:none;border:0;padding:10px 16px;font:600 15px inherit;cursor:pointer;color:var(--ink);border-bottom:3px solid transparent}
+.tab.on{color:var(--navy);border-color:var(--amber)}
+main{max-width:1100px;margin:0 auto;padding:10px 24px 60px}
+.grid{display:grid;grid-template-columns:420px 1fr;gap:28px}@media(max-width:900px){.grid{grid-template-columns:1fr}}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+h2{font-size:18px;margin:0 0 4px}.hint{font-size:13px;color:var(--ink);margin:0 0 12px}
+.grp{margin:14px 0 4px;font-size:12px;font-weight:700;letter-spacing:1.5px;color:#B97A12;text-transform:uppercase}
+.chip{display:inline-block;border:1.5px solid var(--line);background:#fff;border-radius:99px;padding:6px 13px;margin:3px 4px 3px 0;font:500 14px inherit;cursor:pointer;color:var(--navy)}
+.chip:hover{border-color:var(--navy)}.chip.on{background:var(--navy);color:var(--cream);border-color:var(--navy)}
+input[type=text]{width:100%;padding:11px 14px;border:1.5px solid var(--line);border-radius:10px;font:15px inherit;margin-bottom:6px}
+input[type=range]{width:100%;accent-color:var(--amber)}
+.yrs{display:flex;justify-content:space-between;font-weight:700;margin-top:18px}
+.btnrow{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+button.go{background:var(--amber);color:var(--navy);border:0;border-radius:10px;padding:11px 18px;font:700 15px inherit;cursor:pointer}
+button.ghost{background:#ece8da;color:var(--navy);border:0;border-radius:10px;padding:11px 14px;font:600 14px inherit;cursor:pointer}
+.empty{color:var(--ink);padding:40px 10px;text-align:center;line-height:1.6}
+.role{border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:14px;background:#fff}
+.role.first{border:2px solid var(--amber)}
+.rh{display:flex;justify-content:space-between;align-items:baseline;gap:10px}.rn{font-size:20px;font-weight:700}.rp{font-size:22px;font-weight:700}
+.track{background:#ece8da;border-radius:6px;height:10px;margin:8px 0 12px;overflow:hidden}.fill{height:100%;background:var(--amber)}
+.lbl{font-size:12px;font-weight:700;letter-spacing:1.2px;color:#6B7586;text-transform:uppercase;margin:10px 0 2px}
+.tag{display:inline-block;background:#F1EEE2;border-radius:6px;padding:3px 9px;margin:3px 4px 0 0;font-size:13px}
+.tag.miss{background:#FBE9C6}
+.job{display:flex;justify-content:space-between;gap:14px;padding:12px 0;border-top:1px solid var(--line)}
+.job:first-child{border-top:0}.job a{color:var(--navy);font-weight:700;text-decoration:none}.job a:hover{text-decoration:underline}
+.job small{display:block;color:var(--ink);margin-top:2px}.fit{font-weight:700;white-space:nowrap}
+textarea{width:100%;height:200px;padding:14px;border:1.5px solid var(--line);border-radius:10px;font:15px/1.5 inherit}
+.bar{display:grid;grid-template-columns:90px 1fr 46px;gap:10px;align-items:center;margin:8px 0}
+.note{font-size:13px;color:var(--ink);margin-top:26px;line-height:1.5}
+[hidden]{display:none!important}
 </style></head><body>
-<header><h1>Job Role Classifier</h1><p>Paste a job description (or a list of skills). The model guesses which of six tech roles it is: software, ml_data, product, devops, security or design. Runs fully in your browser, nothing is sent anywhere.</p></header>
+<header><h1>What roles fit my skills?</h1>
+<p>Pick the skills you have. The model ranks six tech roles by fit, suggests job titles to search for, and shows real postings that match, with the skills you would still need. Runs in your browser.</p></header>
+<div class="tabs"><button class="tab on" data-t="adv">Find my roles</button><button class="tab" data-t="jd">Check a job description</button></div>
 <main>
-<textarea id="t" placeholder="Paste a job posting here..."></textarea>
-<div class="row"><button class="go" id="go">Classify</button>
-<button class="ex" data-k="software">Example: software</button><button class="ex" data-k="ml_data">Example: ML / data</button>
-<button class="ex" data-k="devops">Example: devops</button><button class="ex" data-k="security">Example: security</button>
-<button class="ex" data-k="design">Example: design</button><button class="ex" data-k="product">Example: product</button></div>
-<div id="result"><h2 id="verdict"></h2><div id="bars"></div><div style="margin-top:14px"><b>Words pushing toward this role:</b><div id="why"></div></div></div>
-<p class="note">Model: TF-IDF (1-2 grams, 3,000 terms) + logistic regression, trained on 3,118 public postings from 43 companies. Company-held-out macro-F1 0.71. Labels come from title/department rules, so the model learns those rules' view of a role. Short inputs give less reliable answers.</p>
+<section id="adv" class="grid" style="align-items:start">
+ <div class="panel">
+  <h2>Your skills</h2><p class="hint">Tap to select. Type to add one that is not listed.</p>
+  <input type="text" id="free" placeholder="e.g. pytorch, k8s, figma, a/b testing (press Enter)">
+  <div id="chips"></div>
+  <div class="yrs"><span>Years of experience</span><span id="yv">2</span></div>
+  <input type="range" id="yrs" min="0" max="10" value="2">
+  <div class="btnrow"><button class="ghost" data-p="ml">Try: ML person</button><button class="ghost" data-p="be">Try: backend dev</button><button class="ghost" data-p="ops">Try: infra</button><button class="ghost" data-p="ux">Try: designer</button><button class="ghost" id="clear">Clear</button></div>
+ </div>
+ <div id="out"><div class="panel empty">Select a few skills on the left.<br>Your best-fit roles will appear here.</div></div>
+</section>
+<section id="jd" hidden>
+ <div class="panel"><h2>Paste a job description</h2><p class="hint">The text model reads the posting and guesses which role it is.</p>
+ <textarea id="jt" placeholder="Paste a job posting..."></textarea>
+ <div class="btnrow"><button class="go" id="jgo">Classify posting</button></div>
+ <div id="jres" style="margin-top:18px"></div></div>
+</section>
+<p class="note">Models trained on 3,118 public postings from 43 companies (Greenhouse and Lever, snapshot 2026-11-16). Role labels come from title rules, so suggestions reflect how these companies name jobs. Skill-based fit is a rough guide (macro-F1 0.48, true role in the top 3 for 90% of postings), not career advice. Listed postings are from that snapshot and may be closed.</p>
 </main>
-<script src="model.js"></script>
+<script src="advisor.js"></script><script src="model.js"></script>
 <script>
-const EX={
-software:"We are hiring a Backend Software Engineer to build scalable APIs and distributed services in Java and Go. You will design microservices, write clean tested code, review pull requests and work with PostgreSQL and Kafka. 3+ years of experience building production backend systems required.",
-ml_data:"Join our applied research team as a Machine Learning Engineer. You will train and evaluate deep learning models in PyTorch, build data pipelines with Spark and SQL, and run experiments on large language models. Master's or PhD in machine learning or a related field preferred.",
-devops:"Looking for a Site Reliability Engineer to own our cloud infrastructure on AWS. You will manage Kubernetes clusters, write Terraform, improve CI/CD pipelines, build monitoring and on-call practices, and drive incident response and uptime.",
-security:"As a Security Engineer you will run threat modeling, penetration testing, vulnerability management and incident response. Experience with application security, cryptography, SIEM tools and securing cloud environments is required.",
-design:"We are looking for a Senior Product Designer to craft intuitive user experiences. You will run user research, create wireframes and prototypes in Figma, maintain our design system and collaborate closely with engineers.",
-product:"As a Product Manager you will own the roadmap for our platform, define requirements, prioritize the backlog, work with engineering and design to launch features, and use customer feedback and metrics to drive product strategy."};
-let M;fetch("model.json").then(r=>r.json()).then(j=>M=j);
-document.querySelectorAll(".ex").forEach(b=>b.onclick=()=>{t.value=EX[b.dataset.k];run()});
-go.onclick=run;
-function run(){
- if(!M||!t.value.trim())return;
- const r=RolePredictor.predict(M,t.value);
- const order=r.classes.map((c,i)=>i).sort((a,b)=>r.proba[b]-r.proba[a]);
- verdict.textContent="Predicted role: "+r.classes[r.best]+" ("+(r.proba[r.best]*100).toFixed(0)+"%)";
- bars.innerHTML=order.map((i,n)=>`<div class="bar ${n?'':'top'}"><b>${r.classes[i]}</b><div class="track"><div class="fill" style="width:${(r.proba[i]*100).toFixed(1)}%"></div></div><span>${(r.proba[i]*100).toFixed(0)}%</span></div>`).join("");
- why.innerHTML=r.top.map(c=>`<span class="chip">${c[0]}</span>`).join("")||"<span class='chip'>no strong terms</span>";
- result.style.display="block";
+const GROUPS={"Languages":["python","java","javascript","typescript","c++","rust","scala","kotlin","swift","sql"],
+"Web and mobile":["react","ios","android","api","microservices"],
+"Cloud and infra":["aws","gcp","azure","kubernetes","docker","terraform","linux","ci/cd","distributed systems","postgres"],
+"Data and ML":["machine learning","deep learning","pytorch","tensorflow","llm","nlp","mlops","gpu","spark","kafka","airflow","statistics"],
+"Security":["security","cryptography","penetration testing","incident response"],
+"Product and design":["figma","user research","prototyping","roadmap","stakeholders","a/b testing","agile"]};
+const SEARCH={software:["Software Engineer","Backend Engineer","Full Stack Engineer","Mobile Engineer"],
+ml_data:["Machine Learning Engineer","Data Scientist","Data Engineer","Research Engineer"],
+devops:["Site Reliability Engineer","DevOps Engineer","Platform Engineer","Infrastructure Engineer"],
+security:["Security Engineer","Application Security Engineer","Security Operations Engineer","Detection Engineer"],
+product:["Product Manager","Technical Product Manager","Associate Product Manager","Product Owner"],
+design:["Product Designer","UX Designer","UX Researcher","Interaction Designer"]};
+const PRESET={ml:["python","pytorch","machine learning","llm","sql"],be:["java","api","microservices","postgres","docker"],ops:["aws","kubernetes","terraform","linux","ci/cd"],ux:["figma","user research","prototyping"]};
+const LABEL={ml_data:"ML and data",software:"Software engineering",devops:"DevOps and infrastructure",security:"Security",product:"Product management",design:"Design"};
+let A,P,M;const sel=new Set();
+Promise.all([fetch("advisor.json").then(r=>r.json()),fetch("postings.json").then(r=>r.json()),fetch("model.json").then(r=>r.json())]).then(([a,p,m])=>{A=a;P=p;M=m;draw();});
+const $=id=>document.getElementById(id);
+function draw(){ // chips
+ const known=new Set(A.skills),extra=[...sel].filter(s=>!known.has(s));
+ $("chips").innerHTML=Object.entries(GROUPS).map(([g,l])=>`<div class="grp">${g}</div>`+l.map(s=>chip(s)).join("")).join("");
+ document.querySelectorAll(".chip").forEach(c=>c.onclick=()=>{toggle(c.dataset.s)});
 }
+const chip=s=>`<button class="chip ${sel.has(s)?'on':''}" data-s="${s}">${s}</button>`;
+function toggle(s){sel.has(s)?sel.delete(s):sel.add(s);draw();render();}
+$("free").addEventListener("keydown",e=>{if(e.key!=="Enter")return;
+ for(let raw of e.target.value.split(",")){let s=raw.trim().toLowerCase();s=A.aliases[s]||s;if(A.skills.includes(s))sel.add(s);}
+ e.target.value="";draw();render();});
+$("yrs").oninput=()=>{$("yv").textContent=$("yrs").value+($("yrs").value==10?"+":"");render();};
+$("clear").onclick=()=>{sel.clear();draw();render();};
+document.querySelectorAll("[data-p]").forEach(b=>b.onclick=()=>{sel.clear();PRESET[b.dataset.p].forEach(s=>sel.add(s));draw();render();});
+function render(){
+ if(!A)return;
+ if(!sel.size){$("out").innerHTML='<div class="panel empty">Select a few skills on the left.<br>Your best-fit roles will appear here.</div>';return;}
+ const yrs=+$("yrs").value,ranked=Advisor.rank(A,sel,yrs),top=ranked.slice(0,3).filter((r,i)=>i===0||r.p>=0.05);
+ const roles=new Set(top.map(r=>r.role)),jobs=Advisor.match(A,P,sel,yrs,roles,40);
+ $("out").innerHTML=top.map((r,n)=>{
+  const js=jobs.filter(j=>j.p.r===r.role).slice(0,4);
+  return `<div class="role ${n?'':'first'}"><div class="rh"><span class="rn">${n?'':'Best fit: '}${LABEL[r.role]}</span><span class="rp">${Math.round(r.p*100)}%</span></div>
+  <div class="track"><div class="fill" style="width:${Math.round(r.p*100)}%"></div></div>
+  <div class="lbl">Job titles to search for</div>${SEARCH[r.role].map(t=>`<span class="tag">${t}</span>`).join("")}
+  <div class="lbl">Matching postings from our data</div>
+  ${js.length?js.map(j=>`<div class="job"><div><a href="${j.p.u}" target="_blank" rel="noopener">${j.p.t}</a><small>${j.p.c}${j.p.y?` · ${j.p.y}+ yrs`:''}</small>${j.missing.length?`<div style="margin-top:4px"><small style="display:inline">To add:</small> ${j.missing.slice(0,5).map(m=>`<span class="tag miss">${m}</span>`).join("")}</div>`:`<div style="margin-top:4px"><span class="tag">you have every skill we detect</span></div>`}</div><span class="fit">${Math.round(j.score*100)}% skills</span></div>`).join(""):'<p class="hint">No close postings. Add more skills.</p>'}
+  </div>`}).join("");
+}
+document.querySelectorAll(".tab").forEach(t=>t.onclick=()=>{document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("on",x===t));$("adv").hidden=t.dataset.t!=="adv";$("jd").hidden=t.dataset.t!=="jd";});
+$("jgo").onclick=()=>{if(!M||!$("jt").value.trim())return;const r=RolePredictor.predict(M,$("jt").value);
+ const ord=r.classes.map((_,i)=>i).sort((a,b)=>r.proba[b]-r.proba[a]);
+ $("jres").innerHTML=`<h2>Looks like: ${LABEL[r.classes[r.best]]} (${Math.round(r.proba[r.best]*100)}%)</h2>`+ord.map(i=>`<div class="bar"><b>${r.classes[i]}</b><div class="track" style="margin:0"><div class="fill" style="width:${r.proba[i]*100}%"></div></div><span>${Math.round(r.proba[i]*100)}%</span></div>`).join("")+`<div class="lbl">Words pushing toward this role</div>`+r.top.map(c=>`<span class="tag">${c[0]}</span>`).join("");};
 </script></body></html>

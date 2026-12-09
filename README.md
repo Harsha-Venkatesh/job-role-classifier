@@ -10,7 +10,7 @@ Six roles: software, ml_data, product, devops, security, design.
 | `code/` | `collect.py` (scraper), `build_dataset.py` (clean, dedupe, label, features), `model.py` (model comparison), `final_eval_export.py` (final scores and model export), `advisor.py` (skills to role) |
 | `data/jobs_tech.csv.gz` | Final dataset, 3,118 tech postings from 43 companies |
 | `results/` | Model comparison, per-class scores, confusion matrix, error list |
-| `web/` | The GitHub Pages demo (`index.html`, `model.js`, `model.json`) |
+| `web/` | The GitHub Pages demo (`index.html`, `advisor.js`, `model.js`, plus `advisor.json`, `postings.json`, `model.json`) |
 | `docs/` | `PROJECT_NOTES.md` (how it is built) and `PRESENTATION_NOTES.md` (talk track and Q&A) |
 
 ## Run it
@@ -21,6 +21,7 @@ python collect.py                                   # needs internet, writes dat
 python build_dataset.py --raw ../data/raw/2026-11-16 --out ../data/jobs_tech.csv.gz
 python model.py                                     # about 5 minutes
 python final_eval_export.py                         # writes results/ and web/model.json
+python export_advisor.py                            # writes web/advisor.json and web/postings.json
 python advisor.py --skills "python, pytorch, llm" --years 3
 ```
 The raw JSON snapshot is not in the repo. `data/jobs_tech.csv.gz` is the processed output.
