@@ -3,7 +3,7 @@
 Scrape public job postings (Greenhouse and Lever APIs), build our own labeled dataset, and predict the **job role** of a posting from its description text.
 Six roles: software, ml_data, product, devops, security, design.
 
-**Live demo:** https://harsha-venkatesh.github.io/job-role-classifier/ (paste a job description, get role probabilities)
+**Live demo:** https://harsha-venkatesh.github.io/job-role-classifier/ (served from the repo root, redirects to `web/`)
 
 | Folder | What is in it |
 |---|---|
