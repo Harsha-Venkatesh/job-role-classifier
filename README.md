@@ -27,4 +27,4 @@ python advisor.py --skills "python, pytorch, llm" --years 3
 The raw JSON snapshot is not in the repo. `data/jobs_tech.csv.gz` is the processed output.
 To try the demo locally: `cd web && python -m http.server` and open localhost:8000.
 
-Read `docs/PROJECT_NOTES.md` first. The final presentation is in `docs/presentation/` (`final_deck.pdf`, `SLIDES_AND_NOTES.md` with speaker notes, `deck_source/`). The final presentation is in `docs/presentation/` (`final_deck.pdf`, `SLIDES_AND_NOTES.md` with speaker notes, `deck_source/`).
+Read `docs/PROJECT_NOTES.md` first. The final presentation is in `docs/presentation/` (`final_deck.pptx`, `final_deck.pdf`, `SLIDES_AND_NOTES.md` with speaker notes, `deck_source/`). The final presentation is in `docs/presentation/` (`final_deck.pptx`, `final_deck.pdf`, `SLIDES_AND_NOTES.md` with speaker notes, `deck_source/`).
