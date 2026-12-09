@@ -1,0 +1,865 @@
+company,title,department,role,predicted
+affirm,"Analyst, Early Career (Full Stack)",Consumer Analytics,software,ml_data
+affirm,"Analyst II, Credit",Core Analytics,ml_data,product
+affirm,"Analytics Lead, Full Stack",Point of Sale Analytics,ml_data,product
+affirm,"Analytics Lead, Full Stack (Collections & Recoveries)",Core Analytics,ml_data,product
+affirm,"Lead, Technical Account Management (SMB Merchants)",Infrastructure Platform Eng,devops,software
+affirm,"Manager, Software Engineering (Loans Lifecycle)",Financial Platforms - Engineering,software,devops
+affirm,Quantitative Analyst II (Capital Structuring & Analytics),Capital,ml_data,product
+affirm,"Senior Software Engineer, Backend (ML Feature Platform)",Checkout,ml_data,software
+affirm,"Senior Software Engineer, Backend (ML Training and Serving)",Checkout,ml_data,software
+affirm,"Senior Software Engineer, backend (Online Storage)",Infrastructure Platform Eng,software,devops
+affirm,"Senior Staff Software Engineer, Backend (Compute Platform)",Infrastructure Platform Eng,software,devops
+affirm,Staff CIAM Software Engineer,Information Security,software,devops
+affirm,"Staff Software Engineer, Backend (Cost Engineering)",Infrastructure Platform Eng,software,devops
+affirm,Staff Software Engineer (Continuous Integration),Infrastructure Platform Eng,software,devops
+affirm,"Staff Software Engineer, Mobile (App Infrastructure)",Consumer Engineering,devops,software
+airbnb,"Engineering Manager, Guest & Host",Software Engineering,software,product
+airbnb,"Engineering Manager, Guest & Host (Host Listings & Quality)",Software Engineering,software,ml_data
+airbnb,Global Initiatives Curator,Design,design,product
+airbnb,"Manager, Engineering, Dev AI",Software Engineering,ml_data,software
+airbnb,"Operations Engineer, BizTech",Software Engineering,software,devops
+airbnb,"Senior Software Engineer, Analytics Infrastructure",Software Engineering,ml_data,software
+airbnb,"Software Engineer, Analytics Infrastructure",Software Engineering,ml_data,software
+airbnb,"Staff Software Engineer, Data Warehouse",Software Engineering,software,devops
+airbnb,"Systems Engineer, Tech Foundations (Jira cloud)",Software Engineering,devops,software
+anthropic,"AI Infrastructure Operations, Demand Planning",Software Engineering - Infrastructure,ml_data,devops
+anthropic,"AI Outcomes Manager, Enterprise Tech",Sales,ml_data,product
+anthropic,"AI Outcomes Manager, Financial Services",Sales,ml_data,product
+anthropic,"AI Outcomes Manager, GSI",Sales,ml_data,product
+anthropic,"Anthropic Fellows Program, ML Systems & Reinforcement Learning",AI Research & Engineering,ml_data,software
+anthropic,"Anthropic Fellows Program, The Anthropic Institute (Economics & Policy)",AI Research & Engineering,ml_data,security
+anthropic,"Applied AI Architect, Beneficial Deployments (Global & Public Health)",Applied AI,ml_data,software
+anthropic,"Applied AI Architect, Beneficial Deployments (Non-Profits)",Applied AI,ml_data,software
+anthropic,"Applied AI Architect, Cyber Specialist",Applied AI,ml_data,security
+anthropic,"Applied AI Architect, Public Sector",Applied AI,ml_data,security
+anthropic,"Applied AI Architects, Partner",Applied AI,ml_data,product
+anthropic,"Applied AI Engineer, Beneficial Deployments, Life Sciences (Molecular Design)",Applied AI,design,ml_data
+anthropic,"Applied Scientist, Engineering",AI Research & Engineering,software,ml_data
+anthropic,"AV Engineer, Builds and Design",Security,design,devops
+anthropic,"AV Engineer, Platform & Automation",Security,software,devops
+anthropic,AV Operations Specialist,Security,security,product
+anthropic,AV Production Specialist,Security,security,product
+anthropic,Cloud Hyperscaler Readiness Lead,Sales,devops,product
+anthropic,"Communications Manager, Claude Developer Platform",Communications,software,product
+anthropic,Cyber Evaluations Engineer,Safeguards (Trust & Safety),software,security
+anthropic,Data Center Controls Engineer,Compute,software,security
+anthropic,"Developer Education Lead, Claude Platform",Sales,software,ml_data
+anthropic,Developer Relations,Engineering & Design - Product,software,product
+anthropic,"Developer Relations Manager, Claude Platform",Engineering & Design - Product,software,product
+anthropic,"Director, Infrastructure Lease Accounting",Finance,devops,product
+anthropic,"Director, SOX Infrastructure",Finance,devops,product
+anthropic,"Docs Lead, Platform",Engineering & Design - Product,design,product
+anthropic,"Engineering Manager, Agent Runtime Platform",Software Engineering - Infrastructure,software,product
+anthropic,"Engineering Manager, Billing Platform",Engineering & Design - Product,software,ml_data
+anthropic,"Engineering Manager, Claude Platform",Engineering & Design - Product,software,product
+anthropic,"Engineering Manager, Enterprise",Engineering & Design - Product,software,product
+anthropic,"Engineering Manager, Growth",Engineering & Design - Product,software,ml_data
+anthropic,"Engineering Manager, Inference Infrastructure",Software Engineering - Infrastructure,devops,ml_data
+anthropic,"Engineering Manager, Integrity and Attestation",Security,software,security
+anthropic,"Engineering Manager, Scheduler and Fleet Efficiency",Software Engineering - Infrastructure,software,devops
+anthropic,"Engineering Manager, Search",AI Research & Engineering,software,ml_data
+anthropic,"Field Engineer, Data Center Design and Engineering",Compute,design,product
+anthropic,Field Executive Architect,Applied AI,ml_data,product
+anthropic,Forward Deployed Engineer,Applied AI,software,ml_data
+anthropic,Forward Deployed Engineer,Applied AI,software,ml_data
+anthropic,Forward Deployed Engineer,Applied AI,software,ml_data
+anthropic,"Global Head of Renewals, Product & Engineering",Sales,product,ml_data
+anthropic,Incident Response Manager - Product & Engineering,Technical Program Management,product,security
+anthropic,International Infrastructure Accounting,Finance,devops,product
+anthropic,"IT Operations Engineer, Asset Management",Security,software,product
+anthropic,"IT Systems Engineer, Client Platform Engineer, ChromeOS",Security,devops,security
+anthropic,"IT Systems Engineer, Client Platform Engineer, macOS",Security,devops,security
+anthropic,"IT Systems Engineer, M&A",Security,devops,security
+anthropic,"Manager Applied AI Architecture, Healthcare & Life Sciences",Applied AI,ml_data,product
+anthropic,"Manager, Applied AI Cyber Specialists",Applied AI,ml_data,security
+anthropic,"Manager, Corporate Network Engineering",Security,software,security
+anthropic,"Manager, Infrastructure Capex Accounting",Finance,devops,product
+anthropic,"Model Performance Software Engineer, Claude Code",Engineering & Design - Product,software,ml_data
+anthropic,"National Security Lead, APAC",Public Policy,security,product
+anthropic,Performance Engineer,AI Research & Engineering,software,ml_data
+anthropic,"Performance Engineer, Inference Systems",AI Research & Engineering,software,ml_data
+anthropic,"Policy Design Manager, Conventional Weapons",Safeguards (Trust & Safety),design,security
+anthropic,"Policy Design Manager, Integrity and Authenticity",Safeguards (Trust & Safety),design,security
+anthropic,"Policy Development, Technical AI Governance",Public Policy,ml_data,security
+anthropic,Pre-training Data Infrastructure Engineer,AI Research & Engineering,devops,software
+anthropic,Principal Engineer Capacity/Compute,Software Engineering - Infrastructure,software,devops
+anthropic,"Principal Engineer, Privacy",Software Engineering - Infrastructure,software,security
+anthropic,"Product Engineer, Computer Use",AI Research & Engineering,product,ml_data
+anthropic,"Red Team Engineer, Safeguards",Safeguards (Trust & Safety),software,security
+anthropic,"Research Engineer, Chip Design RL",AI Research & Engineering,design,ml_data
+anthropic,"Research Engineer, Cybersecurity RL",AI Research & Engineering,ml_data,security
+anthropic,"Research Engineer, Cybersecurity RL (Reinforcement Learning)",Security,ml_data,security
+anthropic,"Research Engineer / Performance Engineer, RL Distributed Systems",AI Research & Engineering,ml_data,devops
+anthropic,"Research Operations Lead, Biology",AI Research & Engineering,ml_data,product
+anthropic,"Research Scientist, Life Sciences (Large Molecules, Antibody Design)",AI Research & Engineering,design,product
+anthropic,Salesforce Developer,Engineering & Design - Product,software,devops
+anthropic,Security Technology Deployment Specialist,Security,security,devops
+anthropic,"Senior Engineer, Bioinformatics",AI Research & Engineering,software,ml_data
+anthropic,"Senior Manager, Infrastructure Lease Accounting",Finance,devops,product
+anthropic,"Senior Software Engineer, Full-stack",Engineering & Design - Product,software,ml_data
+anthropic,"Senior Staff Software Engineer, API",Engineering & Design - Product,software,ml_data
+anthropic,"Software Engineer, Labs",Engineering & Design - Product,software,ml_data
+anthropic,"Software Engineer, Observability & Profiling",Software Engineering - Infrastructure,software,devops
+anthropic,"Software Engineer, Research Productivity",AI Research & Engineering,ml_data,software
+anthropic,"Software Engineer, Research Tools",AI Research & Engineering,ml_data,software
+anthropic,"Software Engineer, Sandboxing",AI Research & Engineering,software,security
+anthropic,"Software Engineer, Tokens and Prompt Structures",AI Research & Engineering,software,ml_data
+anthropic,"Staff Engineer, Datacenter Server Lifecycle",Software Engineering - Infrastructure,software,devops
+anthropic,"Staff+ Research Engineer, RL Data Platform",AI Research & Engineering,ml_data,software
+anthropic,"Staff + Senior Software Engineer, Inference",Software Engineering - Infrastructure,software,ml_data
+anthropic,"Staff + Senior Software Engineer, Inference Infrastructure",Software Engineering - Infrastructure,devops,ml_data
+anthropic,"Staff+ Software Engineer, Access Programs",Safeguards (Trust & Safety),software,security
+anthropic,"Staff+ Software Engineer, Account Abuse",Safeguards (Trust & Safety),software,security
+anthropic,"Staff+ Software Engineer, Account Creation",Safeguards (Trust & Safety),software,security
+anthropic,"Staff+ Software Engineer, Auth & Identity",Engineering & Design - Product,software,ml_data
+anthropic,"Staff+ Software Engineer, Caching",Software Engineering - Infrastructure,software,devops
+anthropic,"Staff+ Software Engineer, Capacity Engineering",Software Engineering - Infrastructure,software,devops
+anthropic,"Staff+ Software Engineer, Claude App Infrastructure",Software Engineering - Infrastructure,devops,security
+anthropic,"Staff Software Engineer, Claude Code",Engineering & Design - Product,software,ml_data
+anthropic,"Staff+ Software Engineer, Claude Design",Engineering & Design - Product,software,design
+anthropic,"Staff+ Software Engineer, Claude Managed Agents",Engineering & Design - Product,software,ml_data
+anthropic,"Staff+ Software Engineer, Claude Science",Engineering & Design - Product,software,ml_data
+anthropic,"Staff Software Engineer, Code RL",AI Research & Engineering,software,ml_data
+anthropic,"Staff+ Software Engineer, Consumer",Engineering & Design - Product,software,product
+anthropic,"Staff Software Engineer, Continuous Integration",Software Engineering - Infrastructure,software,devops
+anthropic,"Staff+ Software Engineer, Cybersecurity Products",Engineering & Design - Product,software,ml_data
+anthropic,"Staff+ Software Engineer, Databases",Software Engineering - Infrastructure,software,devops
+anthropic,"Staff+ Software Engineer, Deployment",Software Engineering - Infrastructure,software,devops
+anthropic,"Staff+ Software Engineer, Developer Acceleration",Software Engineering - Infrastructure,software,ml_data
+anthropic,"Staff+ Software Engineer, Developer Productivity",Software Engineering - Infrastructure,software,devops
+anthropic,"Staff+ Software Engineer, Distributed Systems",Safeguards (Trust & Safety),software,security
+anthropic,"Staff+ Software Engineer, Enterprise AI Products",Engineering & Design - Product,ml_data,software
+anthropic,"Staff+ Software Engineer, Enterprise Connectivity",Engineering & Design - Product,software,product
+anthropic,"Staff+ Software Engineer, Enterprise (Platform)",Engineering & Design - Product,software,product
+anthropic,"Staff Software Engineer, Environments Infrastructure",AI Research & Engineering,devops,ml_data
+anthropic,"Staff+ Software Engineer, Full-stack",Engineering & Design - Product,software,ml_data
+anthropic,"Staff Software Engineer, Growth",Engineering & Design - Product,software,product
+anthropic,"Staff+ Software Engineer, Inference Velocity",Software Engineering - Infrastructure,software,ml_data
+anthropic,"Staff+ Software Engineer, Infrastructure (Distributed Systems)",Software Engineering - Infrastructure,devops,software
+anthropic,"Staff+ Software Engineer, Memory & Search",Software Engineering - Infrastructure,software,ml_data
+anthropic,"Staff+ Software Engineer, ML Sampling Path",Safeguards (Trust & Safety),ml_data,software
+anthropic,"Staff+ Software Engineer, Observability",Software Engineering - Infrastructure,software,devops
+anthropic,"Staff+ Software Engineer, People Products",Engineering & Design - Product,software,product
+anthropic,"Staff+ Software Engineer, Platform",Engineering & Design - Product,software,devops
+anthropic,"Staff+ Software Engineer, Platform Connectivity",Engineering & Design - Product,software,ml_data
+anthropic,"Staff+ Software Engineer, Platform Distribution",Engineering & Design - Product,software,devops
+anthropic,"Staff+ Software Engineer, Platform Intelligence",Engineering & Design - Product,software,ml_data
+anthropic,"Staff+ Software Engineer, Platform Portability",Engineering & Design - Product,software,devops
+anthropic,"Staff+ Software Engineer, Platform Safety",Engineering & Design - Product,software,ml_data
+anthropic,"Staff+ Software Engineer, Privacy",Software Engineering - Infrastructure,software,security
+anthropic,"Staff Software Engineer, Product",Engineering & Design - Product,software,product
+anthropic,"Staff+ Software Engineer, Product Sandboxing",Engineering & Design - Product,software,devops
+anthropic,"Staff+ Software Engineer, Public Sector",Engineering & Design - Product,software,product
+anthropic,"Staff+ Software Engineer, Safeguards Data",Safeguards (Trust & Safety),software,security
+anthropic,"Staff+ Software Engineer, Safeguards Evals",Safeguards (Trust & Safety),software,ml_data
+anthropic,"Staff+ Software Engineer, Safeguards Infrastructure",Safeguards (Trust & Safety),devops,ml_data
+anthropic,"Staff+ Software Engineer, STEM",AI Research & Engineering,software,ml_data
+anthropic,"Staff+ Software Engineer, Storage + Transfer",Software Engineering - Infrastructure,software,devops
+anthropic,"Staff+ Software Engineer, VectorDB",Software Engineering - Infrastructure,software,ml_data
+anthropic,"Staff + Sr. Software Engineer, Scaling",Software Engineering - Infrastructure,software,ml_data
+anthropic,TPU Performance Engineer,AI Research & Engineering,software,ml_data
+asana,Analytical Engineer,Data,software,ml_data
+asana,Analytical Engineering Manager,Data Analytics,software,ml_data
+asana,"Experience Researcher, PLG",UXR,ml_data,product
+asana,Global Design & Project Manager,Workplace,design,software
+asana,Head of IT Systems Engineering,Information Technology,devops,security
+asana,Head of Research,UXR,ml_data,design
+asana,Product Owner - Netsuite,Finance Technology,product,software
+asana,Senior Analytical Engineering Manager,Data Analytics,software,ml_data
+asana,Senior Infrastructure Engineer (Software-Focused),Product Engineering,devops,software
+asana,"Senior Software Engineer, AI",Product Engineering,ml_data,software
+asana,"Senior Software Engineer, Development Infrastructure",Foundations Engineering,devops,software
+asana,"Senior Software Engineer, Platform Reliability",Product Engineering,devops,software
+asana,"Software Engineer, AI",Product Engineering,ml_data,software
+asana,"Software Engineer, Development Infrastructure",Foundations Engineering,devops,software
+asana,Staff Detection Engineer,Security Engineering,software,security
+asana,"Staff Software Engineer, AI Developer Experience",Foundations Engineering,ml_data,software
+asana,"Staff Software Engineer, ASM",Product Engineering,software,ml_data
+asana,"Staff Software Engineer, Data Loading Infrastructure",Foundations Engineering,devops,software
+asana,"Technical Lead, API",Product Engineering,product,software
+brex,"AI Engineer, Ecosystem",Engineering,ml_data,software
+brex,"AI Engineer, Workbench",Engineering,ml_data,software
+brex,Senior GRC Engineer,Engineering,software,security
+brex,"Senior Software Engineer, Release Infra",Engineering,software,devops
+chime,"Data Scientist, Dispute Risk",Risk,ml_data,product
+chime,"Director, Incident & Availability Engineering",Platform Engineering,software,devops
+chime,Incident Operations Manager,Platform Engineering,software,product
+chime,"Lead Data Scientist, Credit Risk",Risk,ml_data,product
+chime,"Product Manager, Trust and Safety",Trust and Safety Product,security,product
+chime,Senior Application Security Engineer,Security,security,software
+chime,"Senior Software Engineer, Data Engineering",Data Engineering,software,ml_data
+chime,"Senior Software Engineer, Jade Awareness - AI Financial Partner",Member Experience Engineering,ml_data,software
+chime,"Software Engineer, Infrastructure Platform",Platform Engineering,devops,software
+chime,"Software Engineer, Jade Awareness - AI Financial Partner",Member Experience Engineering,ml_data,software
+chime,"Tech Lead Manager, Data Integration Platform",Data Engineering,ml_data,software
+chime,"Tech Lead Manager, Decision Platform",Trust and Safety Engineering,security,software
+chime,"Tech Lead Manager, Disputes Automation",Trust and Safety Engineering,security,software
+chime,"Tech Lead Manager, Human Agent Tooling",Trust and Safety Engineering,security,software
+cloudflare,Capacity Planning Engineer,Infrastructure,software,devops
+cloudflare,Customer Reliability Engineer,Customer Support,software,devops
+cloudflare,Data Center Design Engineer,Infrastructure,design,devops
+cloudflare,Data Center Network Operations Engineer,Engineering,software,devops
+cloudflare,Data Center Operations Engineer,Engineering,software,devops
+cloudflare,Data Engineer,Business Intelligence,ml_data,software
+cloudflare,DCSC Automation Specialist,Infrastructure,devops,software
+cloudflare,"Engineering Manager, Agentic Internet & Data Insights",Engineering,software,product
+cloudflare,"Engineering Manager, Data Center Operations",Engineering,software,devops
+cloudflare,"Engineering Manager, Stablecoins",Emerging Technology and Incubation,software,product
+cloudflare,Enterprise Systems Developer- Order to Cash,Business Intelligence,software,devops
+cloudflare,Forward Deployed Engineer (FDE) - Professional Services,Professional Services,software,devops
+cloudflare,"Forward Deployed Engineer, Professional Services",Professional Services,software,devops
+cloudflare,Hardware Systems Engineer - AI Hardware,Infrastructure,ml_data,devops
+cloudflare,"Hardware Systems Engineer, Hardware Tools / Firmware",Infrastructure,devops,software
+cloudflare,IAM Security Engineer,Security,security,devops
+cloudflare,Infrastructure Business Operations Associate,Infrastructure,devops,ml_data
+cloudflare,Logistics Operations Specialist,Engineering,software,devops
+cloudflare,"Manager, Presales Customer Engineering",Solution Engineering,software,product
+cloudflare,"Model Operations Lead, AI Gateway",Emerging Technology and Incubation,ml_data,product
+cloudflare,Network Deployment Engineer,Infrastructure,software,devops
+cloudflare,Network Deployment Engineer - APJC,Infrastructure,software,devops
+cloudflare,Network Security Engineer,Customer Support,security,software
+cloudflare,"Partner Engineer, Spain",CAM,software,devops
+cloudflare,"Performance Engineer, Kernel and Memory",Engineering,software,devops
+cloudflare,"Principal, Developer Platform Positioning",Developer Relations,software,product
+cloudflare,"Principal Partner Engineer, ANZ",Solution Engineering,software,devops
+cloudflare,"Principal Partner Engineer, Japan (Based in Tokyo)",Solution Engineering,software,devops
+cloudflare,"Principal Software Engineer: Distributed Systems (Config, Test, & Deployment)",Infrastructure,software,devops
+cloudflare,Product Cost Analyst,Accounting and Finance,product,ml_data
+cloudflare,Rack Integration Operations Engineer,Engineering,software,devops
+cloudflare,Response Engineer - Cloudflare Managed Defense Center (CMDC),Security,devops,security
+cloudflare,Security Engineer (IAM),Security,security,devops
+cloudflare,Senior Customer Reliability Engineer,Customer Support,software,devops
+cloudflare,Senior Design Engineer,Emerging Technology and Incubation,design,software
+cloudflare,"Senior Director Digital Native, Customer Engineering",Solution Engineering,software,product
+cloudflare,"Senior Engineering Manager, Cloudflare Network Interconnect",Infrastructure,devops,software
+cloudflare,Senior Engineering Manager - Cloudforce One,Security,devops,software
+cloudflare,Senior Engineering Manager — Network Connectivity,Infrastructure,software,devops
+cloudflare,Senior Linux Engineer,Engineering,software,devops
+cloudflare,"Senior Manager, Customer Engineering, Central Eastern Europe & Israel - Hebrew Speaking",Solution Engineering,software,product
+cloudflare,Senior Network Engineer,Engineering,software,devops
+cloudflare,"Senior Practice Leader, Developer Platform for Professional Services, APAC",Professional Services,software,product
+cloudflare,"Senior Product Manager, Email Security",Product,security,product
+cloudflare,Senior Response Engineer - Cloudflare Managed Defense Center (CMDC),Security,devops,security
+cloudflare,Senior Software Engineer - Addressing Team,Engineering,software,devops
+cloudflare,"Senior Software Engineer, Cloudflare Hyperdrive",Emerging Technology and Incubation,devops,software
+cloudflare,"Senior Software Engineer, Cloudflare Queues",Emerging Technology and Incubation,devops,software
+cloudflare,Senior Software Engineer - Kubernetes platform,Engineering,software,devops
+cloudflare,Senior Software Engineer - Load Balancing,Engineering,software,devops
+cloudflare,Senior Software Engineer - Network Connectivity (Go/Rust),Engineering,software,devops
+cloudflare,"Senior Software Engineer, R2 Gateway",Emerging Technology and Incubation,software,devops
+cloudflare,"Senior Software Engineer, R2 Metadata",Emerging Technology and Incubation,software,devops
+cloudflare,Senior Software Engineer - Security Platform,Engineering,security,devops
+cloudflare,"Senior Software Engineer, Workers Runtime",Emerging Technology and Incubation,software,devops
+cloudflare,Senior Software Engineer - ZTC,Engineering,software,devops
+cloudflare,Senior Systems Engineer,Engineering,devops,software
+cloudflare,"Senior Systems Engineer, AI Gateway",Emerging Technology and Incubation,ml_data,devops
+cloudflare,"Senior Systems Engineer, Basin Platform",Emerging Technology and Incubation,devops,software
+cloudflare,"Senior Systems Engineer, Cloudflare Tunnel",Engineering,devops,software
+cloudflare,"Senior Systems Engineer, Identity & Access Management",Engineering,devops,software
+cloudflare,"Senior Systems Engineer, MCP Server Portals",Engineering,devops,software
+cloudflare,"Senior Systems Engineer, SDKs, Terraform, & Code Generation",Engineering,devops,software
+cloudflare,"Senior Systems Engineer, Workers AI",Emerging Technology and Incubation,ml_data,devops
+cloudflare,Senior Threat Intelligence Engineer,Security,software,security
+cloudflare,Software Engineer,Engineering,software,devops
+cloudflare,"Software Engineer, CDN Configuration Group",Engineering,software,devops
+cloudflare,Software Engineer - Egress (Go/Rust),Engineering,software,devops
+cloudflare,Software Engineer Intern (2027),University,software,devops
+cloudflare,"Software Engineer Intern (2027) - Austin, TX",University,software,devops
+cloudflare,"Software Engineer Intern (2027) - London, UK",University,software,devops
+cloudflare,Software Engineer - Load Balancing,Engineering,software,devops
+cloudflare,"Software Engineer, Network Performance & Reliability (Argo)",Engineering,software,devops
+cloudflare,"Software Engineer, R2 Gateway",Emerging Technology and Incubation,software,devops
+cloudflare,"Software Engineer (Threat Intelligence), Cloudforce One",Security,devops,security
+cloudflare,Staff/Principal Software Engineer - Security Platform,Engineering,security,devops
+cloudflare,System Engineer - Network Systems,Engineering,software,devops
+cloudflare,"Systems Engineer, Browser Isolation",Engineering,devops,software
+cloudflare,Systems Engineer (Data Intelligence & Analytics Team),Business Intelligence,ml_data,software
+cloudflare,"Systems Engineer, Data Intelligence & Analytics Team",Business Intelligence,ml_data,software
+cloudflare,"Systems Engineer, DNS",Engineering,devops,software
+cloudflare,"Systems Engineer, Growth Engineering",Emerging Technology and Incubation,devops,software
+cloudflare,"Systems Engineer, Product Platform Tools",Engineering,devops,software
+cloudflare,"Systems Engineer, SSL/TLS Team",Engineering,devops,software
+cloudflare,"Systems Engineer, WARP",Engineering,devops,software
+cloudflare,Systems Reliability Engineer - Core,Engineering,software,devops
+cloudflare,"Vulnerability Defense Software Engineer, Cloudforce One",Security,devops,security
+cloudflare,Vulnerability Management Engineer,Security,software,security
+coinbase,Embedded Engineer [Office of the CTO],Engineering - Backend,software,ml_data
+coinbase,Enterprise Engineer,Enterprise Applications,software,devops
+coinbase,"Group Product Manager, Core Infrastructure & Reliability",Product,product,devops
+coinbase,"Senior Engineering Manager, Payments Platform",Engineering - Managers,software,devops
+coinbase,Senior Market Data Engineer,Engineering - Data,ml_data,software
+coinbase,Senior Network Engineer,Engineering - Infrastructure,software,devops
+coinbase,"Senior Risk Analyst, Payments Risk Operations",Engineering,software,ml_data
+coinbase,"Senior Software Engineer, Backend/Fullstack (Coinbase Advisor - Agentic Trading)",Engineering,software,ml_data
+coinbase,"Senior Software Engineer, Certificates Management",Engineering - Security,software,devops
+coinbase,"Senior Software Engineer, Compute Platform",Engineering - Infrastructure,software,devops
+coinbase,"Senior Software Engineer, Core Infra Systems",Engineering - Infrastructure,software,devops
+coinbase,"Senior Software Engineer, Core Reliability",Engineering - Infrastructure,software,devops
+coinbase,"Senior Software Engineer, Data Engineering Platform",Engineering - Backend,software,ml_data
+coinbase,Senior Software Engineer - Data Platform,Engineering - Data,software,ml_data
+coinbase,"Senior Software Engineer, Developer Infrastructure",Engineering - Infrastructure,devops,software
+coinbase,"Senior Staff Software Engineer, Platform - IAM",Engineering - Infrastructure,software,security
+coinbase,Senior Threat Intelligence Engineer,Security & Privacy,software,security
+coinbase,"Software Engineer, Blockchain Platform Nodes",Engineering,software,devops
+coinbase,"Software Engineer, Security Platform",Security & Privacy,security,software
+coinbase,"Staff Data Engineer, Market Data",Engineering,ml_data,software
+coinbase,Staff Software Engineer,Enterprise Applications,software,devops
+coinbase,"Staff Software Engineer, AI Developer Productivity",Engineering,ml_data,software
+coinbase,Staff Software Engineer - Backend (Consumer - Agentic Trading),Engineering - Backend,software,ml_data
+coinbase,"Staff Software Engineer, Compute Platform (Routing)",Engineering - Infrastructure,software,devops
+coinbase,"Staff Software Engineer, Core AI Infrastructure",IT,ml_data,software
+coinbase,"Staff Software Engineer, Developer Infrastructure",Engineering - Infrastructure,devops,software
+coinbase,"Staff Software Engineer, Developer Infrastructure (Test Infrastructure)",Engineering - Infrastructure,devops,software
+coinbase,"Staff Software Engineer, Infrastructure (Datastores)",Engineering - Infrastructure,devops,software
+coinbase,"Staff Software Engineer, Security Platform",Security & Privacy,security,software
+coinbase,Threat Intelligence Platform Engineer,Engineering - Security,software,security
+databricks,"Associate Product Manager, New Grad (2027 Start)",University Recruiting - Product,product,ml_data
+databricks,"Director, Field Engineering",Field Engineering - FE Direct Regulated,software,ml_data
+databricks,"Director, Field Engineering",Field Engineering - Other,software,ml_data
+databricks,"Director, Field Engineering Emerging Enterprises & Startups",Field Engineering - FE Direct Emerging,software,ml_data
+databricks,Director of Engineering - Databricks Commercialization & Marketplace,Engineering,software,product
+databricks,Director of Engineering (Data Infrastructure),Executive Engineering - Pipeline,devops,software
+databricks,"Engineering Manager, App Traffic",Engineering,software,devops
+databricks,Engineering Manager - Compute Infra,Executive Engineering - Pipeline,software,devops
+databricks,Engineering Manager - Core Experiences,Executive Engineering - Pipeline,software,devops
+databricks,Engineering Manager - Identity and Access Management (IAM),Engineering - Pipeline,software,security
+databricks,"Engineering Manager, Serverless Compute Platform",Engineering,software,devops
+databricks,Engineering Manager - UI Platform,Executive Engineering - Pipeline,design,software
+databricks,Evergreen - FDE Brazil,Field Engineering,software,ml_data
+databricks,Field CTO - America Industries,Field Engineering - FE Direct Regulated,software,ml_data
+databricks,"Field Engineering Manager, Specialist Solutions Architects",Field Engineering - FE Direct Emerging,software,ml_data
+databricks,"Field Engineering Manager, Specialist Solutions Architects - Nordics",Field Engineering - Other,software,ml_data
+databricks,Forward Deployed Engineer,Professional Services Operations,software,ml_data
+databricks,Forward Deployed Engineer,Professional Services Operations,software,ml_data
+databricks,Forward Deployed Engineer,Professional Services Operations,software,ml_data
+databricks,Forward Deployed Engineer - Emerging Enterprise & DNB,Professional Services Operations,software,ml_data
+databricks,Forward Deployed Engineer (FDE) - Public Sector,Professional Services Operations,software,ml_data
+databricks,Forward Deployed Engineer (Full-stack),Professional Services Operations,software,ml_data
+databricks,Forward Deployed Engineering - Senior Architect,Professional Services Operations,software,ml_data
+databricks,"Manager, Developer Relations - Open Source",Product,software,ml_data
+databricks,"Manager, Engineering - AI/BI",Engineering,ml_data,software
+databricks,"Manager, Field Engineering - Financial Services Industry",Field Engineering - FE Direct Regulated,software,ml_data
+databricks,"Manager, Field Engineering France",Field Engineering - Other,software,ml_data
+databricks,"Manager, Field Engineering France  - Specialist Solutions Architects",Field Engineering - Other,software,ml_data
+databricks,"Manager, Field Engineering Italy",Field Engineering - Other,software,ml_data
+databricks,"Manager, Field Engineering (Launchpad Program)",Field Engineering - Other,software,ml_data
+databricks,"Manager, Field Engineering - MFG",Field Engineering - FE Direct Regulated,software,ml_data
+databricks,"Manager, Field Engineering (Specialist) - HCLS",Field Engineering - FE Direct Regulated,software,ml_data
+databricks,"Manager, Forward Deployed Engineering",Professional Services Operations,software,ml_data
+databricks,"Manager, Forward Deployed Engineering",Professional Services Operations,software,ml_data
+databricks,"Principal Engineer, Authentication",Engineering - Pipeline,software,security
+databricks,"Principal Engineer, Compute Fleet Management",Executive Engineering - Pipeline,software,devops
+databricks,Principal Engineer - Privacy,Engineering - Pipeline,software,security
+databricks,Product Management Intern (2027) - Amsterdam,University Recruiting - Product,product,ml_data
+databricks,Product Management Intern (2027) - Belgrade,University Recruiting - Product,product,ml_data
+databricks,Product Management Intern (2027) - Berlin,University Recruiting - Product,product,ml_data
+databricks,Product Management Intern (Summer 2027),University Recruiting - Product,product,ml_data
+databricks,"Product Manager, New Grad (2027) - Amsterdam",University Recruiting - Product,product,ml_data
+databricks,"Product Manager, New Grad (2027) - Belgrade",University Recruiting - Product,product,ml_data
+databricks,"Product Manager, New Grad (2027) - Berlin",University Recruiting - Product,product,ml_data
+databricks,SAP Functional SME,"Integration, Data, Engineering and Applications",software,ml_data
+databricks,SAP Functional SME,"Integration, Data, Engineering and Applications",software,ml_data
+databricks,SAP Technical Lead,"Integration, Data, Engineering and Applications",software,ml_data
+databricks,Senior Forward Deployed Engineer,Professional Services Operations,software,ml_data
+databricks,Senior Forward Deployed Engineer,Professional Services Operations,software,ml_data
+databricks,Senior Forward Deployed Engineer (Full Stack Engineers),Professional Services Operations,software,ml_data
+databricks,"Senior Forward Deployed Engineer, Sr FDE (L5)",Professional Services Operations,software,ml_data
+databricks,Senior Production Engineer - Realtime Products,Support,software,devops
+databricks,"Senior Software Engineer, AI Native Web Platform",Engineering,ml_data,software
+databricks,Senior Software Engineer  - Application Traffic team,Engineering - Pipeline,software,devops
+databricks,Senior Software Engineer - Backend,Engineering - Pipeline,software,devops
+databricks,Senior Software Engineer - Backend,Engineering - Pipeline,software,devops
+databricks,Senior Software Engineer - Backend,Engineering - Pipeline,software,devops
+databricks,Senior Software Engineer - Backend,Engineering - Pipeline,software,devops
+databricks,Senior Software Engineer (Backend),Engineering - Pipeline,software,devops
+databricks,Senior Software Engineer - Data + AI Observability,Engineering - Pipeline,ml_data,software
+databricks,Senior Software Engineer - Database Engine Internals,Engineering - Pipeline,software,devops
+databricks,Senior Software Engineer - Database Engine Internals,Engineering - Pipeline,software,devops
+databricks,Senior Software Engineer - Fullstack,Engineering - Pipeline,software,ml_data
+databricks,Senior Software Engineer - Fullstack,Engineering - Pipeline,software,devops
+databricks,Senior Software Engineer (Infra),Engineering - Pipeline,software,devops
+databricks,"Senior Software Engineer, Model Serving",Engineering,software,ml_data
+databricks,Senior Software Engineer (Money),Engineering - Pipeline,software,ml_data
+databricks,Senior Software Engineer - Multi Cloud Efficiency,Engineering - Pipeline,devops,software
+databricks,Senior Software Engineer- Networking,Engineering - Pipeline,software,devops
+databricks,Senior Software Engineer - Partner Ecosystem,Engineering,software,ml_data
+databricks,Senior Software Frontend Engineer – Dashboards,Engineering - Pipeline,software,ml_data
+databricks,Senior Staff Software Engineer - IAM,Executive Engineering - Pipeline,software,security
+databricks,Senior Staff Software Engineer- Networking,Executive Engineering - Pipeline,software,devops
+databricks,Senior Staff Software Engineer- Search Quality,Engineering - Pipeline,software,ml_data
+databricks,Skills Systems Architect,Field Engineering - Enablement,software,ml_data
+databricks,Software Engineer - Backend,Engineering - Pipeline,software,devops
+databricks,Software Engineer - Backend,Engineering - Pipeline,software,devops
+databricks,Sr. Automation Engineer - IT Asset Management,Infrastructure,software,devops
+databricks,Sr. Engineering Manager - Agentic Service Platform,Engineering,software,devops
+databricks,Sr. Engineering Manager - Pipelines Engine,Executive Engineering - Pipeline,software,devops
+databricks,Sr. Forward Deployed Engineer,Professional Services Operations,software,ml_data
+databricks,Sr. Forward Deployed Engineer,Professional Services Operations,software,ml_data
+databricks,"Sr. Forward Deployed Engineer (FDE) - Communications, Media, Entertainment & Games",Professional Services Operations,software,ml_data
+databricks,"Sr. Forward Deployed Engineer (FDE) - Communications, Media, Entertainment & Games",Professional Services Operations,software,ml_data
+databricks,Sr. Forward Deployed Engineer (FDE) - Digital Native Business,Professional Services Operations,software,ml_data
+databricks,Sr. Forward Deployed Engineer (FDE) - Financial Services,Professional Services Operations,software,ml_data
+databricks,Sr. Forward Deployed Engineer - FDE (Fullstack),Professional Services Operations,software,ml_data
+databricks,Sr. Forward Deployed Engineer (FDE) - Healthcare & Life Sciences,Professional Services Operations,software,ml_data
+databricks,Sr. Forward Deployed Engineer (FDE) - Public Sector,Professional Services Operations,software,ml_data
+databricks,Sr. Forward Deployed Engineer (FDE) - Retail,Professional Services Operations,software,ml_data
+databricks,Sr. Forward Deployed Engineer (Full-stack),Professional Services Operations,software,ml_data
+databricks,Sr. Forward Deployed Engineer - Public Sector,Professional Services Operations,software,ml_data
+databricks,Sr. Manager – Data & AI Support Engineering,Support,ml_data,devops
+databricks,"Sr. Manager, Engineering - AI/BI",Engineering,ml_data,software
+databricks,"Sr. Manager, Engineering  Configuration Platform Team",Engineering,software,devops
+databricks,"Sr. Manager, Engineering - Search",Engineering,software,ml_data
+databricks,"Sr. Manager, Field Engineering",Field Engineering - Other,software,ml_data
+databricks,"Sr. Manager, Field Engineering",Field Engineering - Other,software,ml_data
+databricks,"Sr. Manager, Field Engineering",Field Engineering - FE Direct Emerging,software,ml_data
+databricks,"Sr.Manager Field Engineering, Digital Natives & Emerging Enterprise France",Field Engineering - Other,software,ml_data
+databricks,"Sr. Manager, Field Engineering - Financial Services (Hunter)",Field Engineering,software,ml_data
+databricks,"Sr. Manager, Field Engineering - Sports",Field Engineering - FE Direct Enterprise,software,ml_data
+databricks,"Sr. Manager, Field Engineering - Telco",Field Engineering - FE Direct Enterprise,software,ml_data
+databricks,Sr Platform Monitoring Engineer,Support,software,devops
+databricks,Sr Production Engineer- Public Sector,Engineering - Pipeline,software,security
+databricks,"Sr Software Engineer, Agentic Applications",Engineering - Pipeline,software,ml_data
+databricks,Sr Software Engineer - Agentic Applications (Full Stack),"Integration, Data, Engineering and Applications",software,ml_data
+databricks,Sr Software Engineer - Backend,Engineering - Pipeline,software,devops
+databricks,Sr. Software Engineer - Backend,Engineering - Pipeline,software,devops
+databricks,Sr. Software Engineer- Databricks AI,Engineering - Pipeline,ml_data,software
+databricks,Sr. Software Engineer - Ingestion Core team,Engineering - Pipeline,software,ml_data
+databricks,Sr Software Engineer-Networking,Engineering,software,devops
+databricks,Sr. Software Engineer - Observability,Engineering - Pipeline,software,devops
+databricks,Sr Software Engineer -Public Sector,Engineering - Pipeline,software,devops
+databricks,Sr. Staff Forward Deployed Engineer,Professional Services Operations,software,ml_data
+databricks,Sr Staff Production Engineer- Public Sector,Engineering,software,security
+databricks,Sr.Staff Software Engineer- Network Platform,Executive Engineering - Pipeline,software,devops
+databricks,Sr Technical Solutions Engineering,Engineering - Pipeline,software,devops
+databricks,Sr Video Producer,Infrastructure,devops,ml_data
+databricks,Staff Data Scientist - Trust and Safety,Engineering - Pipeline,security,ml_data
+databricks,Staff Forward Deployed Engineer,Professional Services Operations,software,ml_data
+databricks,Staff Forward Deployed Engineer,Professional Services Operations,software,ml_data
+databricks,Staff Fullstack Engineer,Engineering - Pipeline,software,ml_data
+databricks,"Staff Fullstack Engineer, Agentic Applications",Engineering - Pipeline,software,ml_data
+databricks,"Staff Partner Engineer, Azure",Product,software,devops
+databricks,Staff Production Engineer- Public Sector,Engineering,software,security
+databricks,"Staff Product Manager, Security",Product,security,product
+databricks,Staff Software Engineer - Access Management,Engineering - Pipeline,software,devops
+databricks,"Staff Software Engineer, Ads Measurement & Orchestration",Engineering - Pipeline,software,ml_data
+databricks,Staff Software Engineer - Backend,Engineering - Pipeline,software,devops
+databricks,Staff Software Engineer - Backend,Engineering - Pipeline,software,devops
+databricks,Staff Software Engineer - Backend,Engineering - Pipeline,software,devops
+databricks,Staff Software Engineer - Backend,Engineering,software,devops
+databricks,Staff Software Engineer - Backend,Engineering - Pipeline,software,devops
+databricks,Staff Software Engineer - Customer Engagement & Docs Platform,Engineering - Pipeline,software,ml_data
+databricks,Staff Software Engineer - Database Engine Internals,Engineering - Pipeline,software,devops
+databricks,Staff Software Engineer - Databases,Engineering - Pipeline,software,devops
+databricks,Staff Software Engineer- Databricks AI,Engineering - Pipeline,ml_data,software
+databricks,Staff Software Engineer- Foundation Model Inference,Engineering,software,ml_data
+databricks,"Staff Software Engineer, Fullstack - AI Product (NYC)",Engineering - Pipeline,ml_data,software
+databricks,Staff Software Engineer - GenAI inference,Engineering - Pipeline,software,ml_data
+databricks,Staff Software Engineer - IAM,Executive Engineering - Pipeline,software,security
+databricks,"Staff Software Engineer, Lakeflow Pipelines DR",Engineering - Pipeline,software,devops
+databricks,Staff Software Engineer - Money Team,Engineering - Pipeline,software,devops
+databricks,Staff Software Engineer - Multi Cloud Efficiency,Engineering - Pipeline,devops,software
+databricks,Staff Software Engineer- Networking,Engineering - Pipeline,software,devops
+databricks,Staff Software Engineer- Public Sector,Engineering,software,devops
+databricks,Staff Software Engineer - Search Platform,Engineering - Pipeline,software,ml_data
+databricks,Staff Software Engineer- Search Quality,Engineering - Pipeline,software,ml_data
+databricks,"Staff Software Engineer, Search Quality",Engineering - Pipeline,software,ml_data
+databricks,Staff Software Engineer  (Search Ranking),Engineering - Pipeline,software,ml_data
+databricks,Staff Systems Development Engineer (GovOps),Engineering - Pipeline,software,devops
+databricks,Staff Technical Solution Engineering,Engineering - Pipeline,software,devops
+databricks,Staff Unified Communications Engineer,Infrastructure,software,devops
+databricks,Systems PhD - Software Engineer,Engineering - Pipeline,software,devops
+databricks,"Technical Business Development Manager, Startup & VC Ecosystem",Product,product,ml_data
+datadog,Applied Science Intern,Engineering Interns,software,ml_data
+datadog,Developer Engagement Lead,Community,software,product
+datadog,"Distinguished Architect, AI",Product Solutions Architecture,ml_data,software
+datadog,Engineering Compensation Partner,People,software,product
+datadog,"Engineering Manager I, Commercial Audit",Security,software,security
+datadog,Field CTO (Japan),Product Solutions Architecture,product,software
+datadog,Group Product Manager - Code Security,Product Management,security,product
+datadog,"Manager I, Engineering - Anomaly Detection",Leadership,software,ml_data
+datadog,"Manager I, Engineering - Code Intelligence",Leadership,software,ml_data
+datadog,"Manager I, Engineering - Husky",Leadership,software,devops
+datadog,"Manager I, Engineering - Observability Pipelines",Leadership,software,devops
+datadog,"Manager II, Developer Advocacy",Community,software,product
+datadog,"Manager II, Engineering - AI DBM",Leadership,ml_data,software
+datadog,"Senior Manager, Product Design - Security",Product Design,security,design
+datadog,"Senior Manager, Product Solutions Architecture",Product Solutions Architecture,product,software
+datadog,"Senior Network Engineer, Office Technology",Enterprise Technology,software,devops
+datadog,Senior Partner Manager - Channels (Security),Channels & Alliances,security,product
+datadog,Senior Partner Manager - Channels (Security),Channels & Alliances,security,product
+datadog,Senior Technology Partner Engineer,Product Management,software,ml_data
+discord,QA/DevOps Engineer,Business Systems,devops,software
+discord,"Staff Software Engineer, Enterprise Platform",IT & Corporate Security,software,devops
+dropbox,Infrastructure Software Engineer,EPD,devops,software
+dropbox,Infrastructure Software Engineer,EPD,devops,software
+dropbox,"Senior Client Platform Engineer, Endpoint Platform & Automation",CorpEng (Sub Team),software,devops
+dropbox,"Senior Corporate Enterprise Platform Engineer, Windows",CorpEng (Sub Team),software,devops
+duolingo,"Senior Director of Engineering, New Subjects",Software Engineering,software,ml_data
+duolingo,"Senior Engineering Manager, Product",Engineering,product,software
+duolingo,Senior Site Reliability Engineer,Engineering,devops,software
+elastic,AI Tool Admin,Marketing Operations,ml_data,software
+elastic,"Director of Data and Analytics, Self Service Cloud",SSC,ml_data,software
+elastic,Lead Data Engineer,IT,ml_data,devops
+elastic,Lead Salesforce Full Stack AI Engineer,IT,ml_data,software
+elastic,"Manager, Salesforce Revenue Cloud",IT,devops,software
+elastic,Okta Identity Engineer,IT,software,devops
+elastic,"Principal, Agentic Engineering Platform",Consulting - Global,software,ml_data
+elastic,Principal AI Ecosystem Architect - OpenAI/Anthropic,SA - Partner SA - AMER,ml_data,product
+elastic,"Principal Product Manager, Security Pricing and Packaging (Serverless) - Security Solutions",Security - Cross Team,security,product
+elastic,Principal Software Engineer - Global UX - Application - Platform,Platform - Application Experience,software,design
+elastic,Principal Software Engineer I - Serverless - Platform Control Plane,Platform - Control Plane,software,devops
+elastic,Principal Software Engineer (Networking) - Platform Infra,Platform - Control Plane,software,devops
+elastic,Principal Software Engineer - Performance Tuning - Elasticsearch,Platform - Elasticsearch,software,devops
+elastic,"Senior Engineer, Competitive Benchmarking & Performance",Platform - Elasticsearch,software,devops
+elastic,Senior Go/Kubernetes Engineer - Core/Infra -  Elasticsearch,Platform - Elasticsearch,software,devops
+elastic,Senior Java Engineer - Core/Infra - Elasticsearch,Platform - Elasticsearch,software,devops
+elastic,"Senior Manager, Endpoint Protections",Security - Protections,security,software
+elastic,Senior Software Engineer - EDR Workflows - Security,Security - Integrations,security,software
+elastic,Senior Value Engineer - West,SA - AMER - Value Engineer,software,ml_data
+elastic,Software Engineer II - EDR Workflows - Security,Security - Integrations,security,software
+elastic,Software Engineer II (Networking) - Platform Infra,Platform - Control Plane,software,devops
+elastic,Software Engineering Manager - Global UX - Applications - Platform,Platform - Cross Team,software,product
+elastic,Sr. Salesforce DevOps Engineer,IT,devops,software
+figma,Data Engineer Intern (2027),Early Career,ml_data,software
+figma,"Manager, Product Management - Figma Platform Experience",Product,product,design
+figma,"Manager, Software Engineering - AI Infrastructure",Engineering,ml_data,software
+figma,"Manager, Software Engineering - AI Observability",Engineering,ml_data,software
+figma,"Manager, Software Engineering - UX Platform",Engineering,software,design
+figma,"PhD Intern, Software Engineer - Graphics (2027)",Early Career,software,design
+figma,"PhD Intern, Software Engineer - Interaction Design (2027)",Early Career,software,design
+figma,"Product Builder, AI Insights",Design,ml_data,design
+figma,Researcher - Rapid Research,Design,ml_data,design
+figma,Software Engineer - AI Platforms,Engineering,ml_data,software
+figma,"Software Engineer - AI Product (London, United Kingdom)",Engineering,ml_data,design
+figma,Software Engineer - Data Infrastructure,Engineering,devops,ml_data
+fivetran,GRC Staff Engineer,IT & Sec Department,software,security
+fivetran,"Principal Software Engineer, AI Tooling & Adoption",Engineering Department,ml_data,software
+fivetran,Senior Product Analyst,Analytics Department,product,ml_data
+fivetran,Senior Software Engineer - Developer Productivity,Engineering Department,software,devops
+fivetran,"Senior  Staff Systems Engineer, Data & Integrations",Systems Engineering Department,devops,software
+fivetran,Senior Systems Engineer - Data and Integrations,Systems Engineering Department,devops,software
+fivetran,Staff Software Engineer - Developer Productivity,Engineering Department,software,devops
+flexport,Senior IT Systems Engineer,IT,devops,security
+flexport,"Senior Software Engineer, DevEx",Engineering,software,devops
+flexport,"Software Engineer II, DevEx",Engineering,software,devops
+flexport,Solutions Consultant,Solutions Engineering,software,product
+flexport,"Staff Software Engineer, DevEx",Engineering,software,devops
+gitlab,"AI Transformation Owner, CRO",Enablement,ml_data,product
+gitlab,"Backend Engineer (Python),AI Engineering: Agent Foundations",AI Engineering,ml_data,software
+gitlab,"Director of Engineering, Database Excellence",Data Engineering,software,devops
+gitlab,Engineering Manager,Platforms Engineering,software,devops
+gitlab,"Engineering Manager, Architecture Engineering: Async",Architecture Engineering,software,devops
+gitlab,"Engineering Manager, Dedicated Integrations",Platforms Engineering,software,devops
+gitlab,"Engineering Manager, Tenant Scale: Gitaly",Tenant Scale Engineering,software,devops
+gitlab,"Fullstack Engineer (TypeScript), AI Engineering: Duo Client SDK",AI Engineering,ml_data,software
+gitlab,Migration Engineer - GitLab Dedicated,Dedicated Migrations,software,devops
+gitlab,People Systems Engineer,People Technology,devops,software
+gitlab,"Principal Engineer, Duo Agent Platform",AI Engineering,software,ml_data
+gitlab,"Senior Backend Engineer, Core DevOps",DevOps Engineering,devops,software
+gitlab,"Senior Backend Engineer, Core DevOps: Artifact Central - PST",DevOps Engineering,devops,software
+gitlab,"Senior Product Manager, Secret Detection and Vulnerability Research",Security & Compliance,product,security
+gitlab,Senior Release Engineer,Enterprise Applications,software,devops
+gitlab,"Senior Software Engineer, SSCS : Authentication",Sec Engineering,software,security
+gitlab,"Software Engineer, Delivery : Release",Platforms Engineering,software,devops
+gitlab,"Staff Backend Engineer, Architecture Engineering: Nonlinear Productivity",Architecture Engineering,software,ml_data
+gitlab,"Staff Backend Engineer, Core DevOps: CI/CD Artifact Management (PST)",DevOps Engineering,devops,software
+gitlab,"Staff Backend Engineer, Database Automation (Go)",Data Engineering,software,devops
+gitlab,Staff Site Reliability Engineer - Monitoring and Anomaly Detection (Monetization),Data Engineering,devops,ml_data
+gitlab,Staff Software Engineer - NLP,Architecture Engineering,ml_data,software
+gitlab,"Staff Software Engineer, Security Foundations",Sec Engineering,security,software
+gusto,Payment Operations Manager,Product Management,product,security
+gusto,"Staff Software Engineer, Core AI Platforms",Engineering,ml_data,software
+gusto,"Staff Software Engineer, Gustie Assist",Engineering,software,ml_data
+instacart,Detection Engineer II,Security,software,security
+instacart,Principal Computer Vision Engineer,Software Engineering,ml_data,software
+instacart,"Senior Software Engineer, Enterprise AI",Software Engineering,ml_data,software
+lyft,"Analytics Lead, Central Market Management",Central Market Management & AI,ml_data,product
+lyft,Business Systems Engineer,All Talent Team Access,devops,ml_data
+lyft,Data Engineer,Lyft Ads,ml_data,software
+lyft,Data Engineer Intern (Summer 2027),Early Talent,ml_data,software
+lyft,Hardware Field Quality Engineer Intern (Summer 2027),Early Talent,software,ml_data
+lyft,Industrialization Engineer Intern (Summer 2027),Early Talent,software,security
+lyft,"Senior Product Manager, Rider ML/AI",Rider App,product,ml_data
+lyft,"Senior Software Engineer, AI Entries",Applied AI,ml_data,software
+lyft,"Senior Software Engineer, Data Pipelines",Infrastructure,software,devops
+lyft,"Senior Software Engineer, Forecasting & Real-Time Optimization",Forecasting & Real-Time Optimization Platform,software,ml_data
+lyft,Senior Software Engineer – Mapping & Geospatial Systems,Mapping,software,ml_data
+lyft,Software Engineer,All Talent Team Access,software,security
+lyft,UX Research Intern (Summer 2027),Early Talent,design,ml_data
+mongodb,"Director, Engineering",Database Interfaces and Architecture,software,devops
+mongodb,"Engineering Manager, AI Builder Experience",AI Builder Experience,ml_data,software
+mongodb,"Lead, Engineering Backup",Durability and Availability,software,devops
+mongodb,"Manager, Client Platform Engineering",Global Enterprise Technology (GET),software,devops
+mongodb,"Manager, Product - AI Builder Experience",AI Builder Experience,ml_data,product
+mongodb,Senior Engineer - Enterprise Architecture,Enterprise Architecture,software,ml_data
+mongodb,Senior Forward Deployment Engineer,App Modernization ENG,software,ml_data
+mongodb,"Senior Manager, AI and People Transformation",HR Operations,ml_data,software
+mongodb,"Senior Manager, Engineering",Observability & Adoption Engineering,software,devops
+mongodb,Senior Network Engineer,Global Enterprise Technology (GET),software,devops
+mongodb,Senior Platform Engineer,Data & Platform,software,devops
+mongodb,Senior Product Manager,Product & Technology,product,software
+mongodb,"Senior Site Reliability Engineer, Infrastructure Security",Site Reliability Engineering,security,devops
+mongodb,"Senior Software Engineer, AI Builder Experience (ABX)",AI Builder Experience,ml_data,software
+mongodb,"Senior Software Engineer, AI Framework Integrations",AI Builder Experience,ml_data,software
+mongodb,"Senior Software Engineer, Atlas API Experience - Integrations",Atlas Core Data Services,software,devops
+mongodb,"Senior Software Engineer, Atlas Clusters Security",Atlas Core Data Services,security,devops
+mongodb,"Senior Software Engineer, Deployments",Site Reliability Engineering,software,devops
+mongodb,"Senior Software Engineer, Forward Deployed AI Engineer",App Modernization PM,ml_data,software
+mongodb,"Senior Software Engineer, Forward Deployed AI Engineer",App Modernization PM,ml_data,software
+mongodb,"Senior Software Engineer, Server Networking Security (Rust)",Database Interfaces and Architecture,security,software
+mongodb,"Senior Software Engineer (SRE), Infrastructure Security",Site Reliability Engineering,security,devops
+mongodb,"Senior Software Engineer, Storage Layer Services",Durability and Availability,software,devops
+mongodb,Software Engineer 3,Atlas Search,software,ml_data
+mongodb,"Software Engineer 3, AI Framework Integrations",AI Builder Experience,ml_data,software
+mongodb,Software Engineer 3 - Enterprise Architecture,Enterprise Architecture,software,ml_data
+mongodb,Staff Engineer,App Modernization ENG,software,devops
+mongodb,Staff Engineer - Netsuite Business Systems,FIN Tech,software,devops
+mongodb,"Staff Engineer, Observability",Observability & Adoption Engineering,software,devops
+mongodb,"Staff Site Reliability Engineer, InfraSec",Site Reliability Engineering,devops,security
+mongodb,"Staff Site Reliability Engineer, Infrastructure Security",Site Reliability Engineering,security,devops
+okta,"Engineering Manager, Okta Access Gateway",SW Eng - Core Identity-670,software,devops
+okta,"Engineering Manager, Okta Identity Governance",SW Eng - Applications-674,software,product
+okta,ISV Success Manager,Cloudmaker-698,devops,product
+okta,"Manager, Engineering - Identity Threat Protection",SW Eng - Core Identity-670,software,security
+okta,"Manager, Engineering, SecureAI",SW Eng - Applications-674,software,security
+okta,Principal Product Acceleration Specialist - Auth0,Product Acceleration Team-394,product,software
+okta,Principal Software Engineer in Test,SW Eng - Applications-674,software,ml_data
+okta,Senior Database Reliability Engineer (DBRE),Tech Ops-610,software,devops
+okta,"Senior Director, R&D Planning & Operations",HQ Engineering-625,software,ml_data
+okta,"Senior Manager, Solutions Engineering, Auth0",SE Field-321,software,product
+okta,Senior Platform Engineer (Auth0),SW Eng - Infrastructure-672,software,devops
+okta,Senior Product Acceleration Specialist - Auth0,Product Acceleration Team-394,product,software
+okta,Senior Product Designer - Enterprise Security,Product Design & UXR-650,security,design
+okta,Senior Product Manager - Agentic Security (Auth0),Product Management-810,security,product
+okta,Senior Software Engineer,SW Eng - Infrastructure-672,software,devops
+okta,Senior Software engineer - Advanced Threat Protection,Security Engineering-695,software,security
+okta,Senior Software Engineer (Core Frontier),Emerging Tech-694,software,devops
+okta,Senior Software Engineer - Core Identity (Auth0),Emerging Tech-694,software,devops
+okta,Senior Software Engineer - Core Infrastructure,SW Eng - Infrastructure-672,devops,software
+okta,"Senior Software Engineer, Datastores (Auth0)",SW Eng - Infrastructure-672,software,devops
+okta,"Senior Software Engineer (Frontend) - MFA, Assurance, Policies and Hybrid Access",SW Eng - Applications-674,software,security
+okta,Senior Software Engineer - Fullstack,BT Go To Market Technology-173,software,devops
+okta,Senior Software Engineer in Test,Engineering Quality-630,software,devops
+okta,Senior Software Engineer in Test,SW Eng - Applications-674,software,security
+okta,Senior Software Engineer - Java Developer,SW Eng - Applications-674,software,ml_data
+okta,Senior Software Engineer (NetSuite Developer),BT People Legal and Finance Technology-155,software,ml_data
+okta,"Senior Software Engineer, Observability (Auth0)",SW Eng - Infrastructure-672,software,devops
+okta,"Senior Software Engineer, Performance ( Toronto)",SW Eng - Infrastructure-672,software,devops
+okta,"Senior Software Engineer, Platform Network (Auth0)",SW Eng - Infrastructure-672,software,devops
+okta,Senior Software Engineer – Tooling & Platform (Terraform),SW Eng - Infrastructure-672,software,devops
+okta,Software Backend Architect,SW Eng - Core Identity-670,software,devops
+okta,Software Engineering Manager - Core & Resilience Engineering,SW Eng - Infrastructure-672,software,devops
+okta,"Sr. Manager, Digital Product Owner",Web Marketing-465,product,design
+okta,Sr. Product Analyst (Xactly),BT People Legal and Finance Technology-155,product,devops
+okta,"Sr. Software Engineer, AI Platform & Infrastructure",Digital Workers-816,ml_data,software
+okta,Staff Client Platform Engineer,BT Engineering Services-779,software,devops
+okta,Staff DevSecOps Engineer (TS/SCI),Sec - Vulnerability Management & Sec Arch-772,software,security
+okta,Staff FullStack Engineer,BT Go To Market Technology-173,software,ml_data
+okta,"Staff FullStack Engineer, Secures AI",SW Eng - Applications-674,ml_data,software
+okta,Staff Network Engineer,BT Engineering Services-779,software,devops
+okta,"Staff Site Reliability Engineer, Security- GCP",Security Engineering-695,security,devops
+okta,Staff Software Engineer,SW - Engineering Services-676,software,devops
+okta,Staff Software Engineer,SW Eng - Applications-674,software,devops
+okta,Staff Software Engineer,Spera Eng-722,software,security
+okta,Staff Software Engineer,BT People Legal and Finance Technology-155,software,devops
+okta,Staff Software Engineer,SW Eng - Infrastructure-672,software,devops
+okta,Staff Software Engineer - Advanced Threat Protection,Security Engineering-695,software,security
+okta,"Staff Software Engineer, AI Platform & Infrastructure",Digital Workers-816,ml_data,software
+okta,"Staff Software Engineer - Backend, Identity Threat Protection",SW Eng - Applications-674,software,security
+okta,"Staff Software Engineer, Core Infrastructure",SW Eng - Infrastructure-672,devops,software
+okta,"Staff Software Engineer, Data Platform",SW Eng - Applications-674,software,devops
+okta,"Staff Software Engineer, Identity Threat Protection",SW Eng - Core Identity-670,software,security
+okta,"Staff Software Engineer, Security Engineering",Security Engineering-695,security,devops
+okta,"Staff TDI Site Reliability Engineer, Okta Federal",BT Engineering Services-779,devops,security
+okta,Staff UX Researcher,Product Design & UXR-650,design,ml_data
+pagerduty,HR Infrastructure & Operations Manager,People,devops,software
+peloton,Sr. PLM Platform Architect,Product Development,product,software
+peloton,Sr. Product Quality Engineer,Hardware,product,security
+pinterest,Insights Solutions Partner II,Ads Product & Innovation,product,ml_data
+pinterest,"Manager II, Engineering - Kubernetes Platform",Infrastructure and SRE,software,devops
+pinterest,"Principal Engineer, Big Data Platform",Data Engineering,software,devops
+pinterest,"Principal Engineer, Indexing & Retrieval Infrastructure",Data Engineering,devops,software
+pinterest,Product Design Intern (USA),University Engineering,design,product
+pinterest,"Product Policy Lead, Ads",Trust and Safety Ops,product,ml_data
+pinterest,"Software Engineer II, Data Analytics & Engineering",Consumer Engineering,software,ml_data
+pinterest,Sr. Measurement Partner,Ads Product & Innovation,product,ml_data
+pinterest,"Sr. Qualitative Product Researcher, Search & Home Personalization",Design,ml_data,design
+pinterest,"Sr. Staff Qualitative Product Researcher, Ads",Design,ml_data,design
+pinterest,Sr. UX Engineer,Design,design,software
+pinterest,"Staff Data Scientist, Trust and Safety",Consumer Engineering,security,ml_data
+pinterest,"Staff Qualitative Product Researcher, Ads Integrity",Design,ml_data,design
+pinterest,"Staff Software Engineer, Capacity Engineering",Data Engineering,software,devops
+pinterest,"Staff Software Engineer, Infrastructure Data Engineering",Infrastructure and SRE,ml_data,software
+pinterest,"Staff Software Engineer, Product Infrastructure",Data Engineering,devops,software
+pinterest,UX Quantitative Research Intern (USA),University Engineering,design,ml_data
+reddit,"Engineering Manager, Ads Product Catalogs",Ads Product & Engineering,product,software
+reddit,"Engineering Manager, Knowledge Graph Platform",Ads Product & Engineering,software,ml_data
+reddit,"Senior Backend Engineer, IAM",Infrastructure,software,security
+reddit,"Senior Software Engineer, Agentic Ads Experience",Ads Product & Engineering,software,ml_data
+reddit,Senior Software Engineer - DevX,Dev Platform,software,devops
+reddit,"Senior Software Engineer, GRC","Security, Privacy & Assurance",software,security
+reddit,"Senior Software Engineer, Infrastructure Engineering",Infrastructure,devops,software
+reddit,"Senior Staff Machine Learning Engineer, Feed Relevance",ML & Search,ml_data,software
+reddit,"Software Engineer, Ads",Ads Product & Engineering,software,ml_data
+reddit,"Software Engineer, Infrastructure Engineering",Infrastructure,devops,software
+reddit,"Staff Backend Engineer, Moderation Enforcement",Safety - Tech & Ops,software,ml_data
+reddit,"Staff Backend Engineer, User Safety",Safety - Tech & Ops,software,ml_data
+reddit,"Staff Machine Learning Engineer, AI Security","Security, Privacy & Assurance",security,ml_data
+reddit,"Staff Software Engineer, Onboarding",Consumer Engineering,software,ml_data
+reddit,Staff Software Engineer - Site Defense,Infrastructure,software,devops
+reddit,"Trust and Safety Policy, Ads Policy,  Lead (Europe)",Legal,security,ml_data
+robinhood,"Senior AI Operations Engineer, Enterprise Tech",Enterprise Technology Division,ml_data,devops
+robinhood,Senior Client Platform Engineer,Enterprise Technology Division,software,devops
+robinhood,Senior Quality Engineer,Engineering Excellence,software,product
+robinhood,"Senior Software Developer, Kubernetes Compute",ENG Infrastructure,software,devops
+robinhood,"Senior Software Engineer, AI Security",Security Division,security,software
+robinhood,"Senior Software Engineer, Capacity & Efficiency",Engineering Excellence,software,devops
+robinhood,"Senior Software Engineer, Storage Platform",ENG Infrastructure,software,devops
+robinhood,"Senior Staff Software Developer, Developer Infrastructure",ENG Data and AI Platform Division,devops,software
+robinhood,"Senior Staff Software Engineer, Developer Infrastructure",ENG Data and AI Platform Division,devops,software
+robinhood,"Software Developer, Data Engineering",ENG Data Science,software,ml_data
+robinhood,"Staff Software Engineer, AI Security",Security Division,security,software
+robinhood,"Staff Software Engineer, Exchange Platform",Bitstamp - Engineering Division,software,devops
+robinhood,"Staff Software Engineer, Robinhood Command Center",Engineering Excellence,software,devops
+robinhood,"Staff Software Engineer, Security Platform",Security Division,security,software
+samsara,"Manager, Firmware Engineering",Safety AI,software,ml_data
+samsara,"Manager II, Software Engineering, Infrastructure",Platform,devops,software
+samsara,"Manager, Operations Program Management",Global Ops Engineering,software,product
+samsara,"Senior Manager, Engineering Program Management",Hardware Engineering,software,product
+samsara,Senior Product Training Specialist,Customer Success,product,ml_data
+samsara,Software Engineer - Data Platform,Platform,software,devops
+samsara,"Specialist Seller, Enterprise Core (AI Products)",Product Specialists,ml_data,product
+samsara,Sr. Content Developer,Support,software,ml_data
+samsara,Staff Product Design Engineer,Hardware Engineering,design,product
+samsara,"Staff Software Engineer, DevEx",Platform,software,devops
+samsara,Staff Software Engineer - Platform and Infrastructure,Platform,devops,software
+scaleai,"DevOps Engineer, Infrastructure & Security",Public Sector Engineering,security,ml_data
+scaleai,"Engineering Manager, Frontier AI Infrastructure - Public Sector",Public Sector Engineering,ml_data,software
+scaleai,"Engineering Manager, Saudi Arabia",GPS Engineering,software,ml_data
+scaleai,"Frontier Agent Engineering Manager, Enterprise",Enterprise Engineering,software,ml_data
+scaleai,Frontier Agents Engineer (Forward Deployed Engineering),Enterprise Engineering,software,ml_data
+scaleai,"Full-Stack Software Engineer, (Forward Deployed), GPS",GPS Engineering,software,ml_data
+scaleai,"Infrastructure Software Engineer, Apps Platform",Applications Platform Engineering,devops,software
+scaleai,"Infrastructure Software Engineer, Enterprise GenAI",Applications Platform Engineering,devops,software
+scaleai,IT Systems Engineer,"Data, Technology & Systems",devops,security
+scaleai,"Principal Software Engineer, GPS",GPS Engineering,software,ml_data
+scaleai,"Product Manager, AI Applications",GPS Product,product,ml_data
+scaleai,"Product Manager of AI Applications, Global Public Sector",GPS Product,product,ml_data
+scaleai,Senior AI Product Manager,Gen AI Product,product,ml_data
+scaleai,"Senior Engineering Manager, Kuwait",GPS Engineering,software,ml_data
+scaleai,Senior Frontier Agents Engineer (Forward Deployed Engineering),Enterprise Engineering,software,ml_data
+scaleai,"Senior Full-Stack Software Engineer, (Forward deployed), GPS",GPS Engineering,software,ml_data
+scaleai,"Senior Infrastructure Software Engineer, Apps Platform",Applications Platform Engineering,devops,software
+scaleai,"Senior Infrastructure Software Engineer, Enterprise AI",Applications Platform Engineering,ml_data,devops
+scaleai,"Senior Software Engineer, Agent Oversight",Applications Platform Engineering,software,ml_data
+scaleai,Senior Staff Frontier Agents Engineer,Enterprise Engineering,software,ml_data
+scaleai,"Software Engineer, Frontier AI Infrastructure",Public Sector Engineering,ml_data,software
+scaleai,Software Engineer - New Grad,University,software,ml_data
+scaleai,"Software Engineer, Platform",Horizontals EPD,software,ml_data
+scaleai,"Software Engineer, Public Sector - New Grad",University,software,ml_data
+scaleai,Staff Frontier Agents Engineer (Forward Deployed Engineering),Enterprise Engineering,software,ml_data
+scaleai,"Staff Full-Stack Software Engineer, (Forward Deployed), GPS",GPS Engineering,software,ml_data
+scaleai,"Staff Full-Stack Software Engineer, (Forward Deployed), GPS",GPS Engineering,software,ml_data
+scaleai,"Staff Product Manager, Agentic Platform",Public Sector Product,product,ml_data
+scaleai,"Staff Software Engineer, AI Developer Tooling",Horizontals EPD,ml_data,software
+scaleai,"Staff Software Engineer, Enterprise GenAI",Applications Platform Engineering,software,ml_data
+scaleai,"Staff Software Engineer, Public Sector",Public Sector Engineering,software,ml_data
+scaleai,"Systems Engineering Integration & Test Lead, Public Sector",Public Sector,devops,software
+stripe,AI Engineer,1155 SA Transformation,ml_data,software
+stripe,"Backend Engineer, Core Technology",8127 Core Infrastructure,software,devops
+stripe,"Backend Engineer, Payments Experiences",8516 Payments Global,software,product
+stripe,"Business Development Manager, Agentic Commerce",1650 AI GTM Strategy & Solutions,ml_data,product
+stripe,"Creative Engineer, Stripe Creative Lab",8113 Brand Studio,software,design
+stripe,"Engineering Manager, Agentic Commerce",8510 Agentic Commerce,software,product
+stripe,"Engineering Manager, Commerce Systems",8121 Commerce Systems,software,product
+stripe,Engineering Manager - Internal Systems Automations Platform,7420 Finance Systems,software,product
+stripe,"Engineering Manager, Machine Learning - Fraud Detection",8535 Risk Credit & Fraud,ml_data,software
+stripe,"Engineering Manager, Money as a Service (MaaS)",8278 MaaS APAC,software,product
+stripe,"Engineering Manager of Managers, Service Infrastructure",8186 Service Platform,devops,software
+stripe,"Financial Data Analyst Intern, Technical Operations",8548 Payins - Eng,ml_data,software
+stripe,"Full Stack Software Engineer, Brazil",8516 Payments Global,software,product
+stripe,"Head of AI Startups, EMEA",1180 GEO Sales HQ (EMEA),ml_data,product
+stripe,Implementation Consultant Professional Services (AI Companies),1141 AMER Delivery,ml_data,product
+stripe,"Infrastructure Engineer, Privy",9001 Privy - R&D,devops,software
+stripe,Integration Engineer (Metronome),9014 Metronome - R&D,software,product
+stripe,"Integration Engineer, Metronome",9014 Metronome - R&D,software,product
+stripe,"Integration Engineer, Metronome",9014 Metronome - R&D,software,product
+stripe,"Integration Reliability Engineer, Technical Operations",8581 Global Payments Experiences,software,devops
+stripe,"Policy Lead, AI Infrastructure",6309 Policy Development,ml_data,product
+stripe,"Product Designer, Terminal",8811 Product Design,design,product
+stripe,"Product Integration Reliability Engineer, Money Management",8531 Crypto Product,product,devops
+stripe,"Product Support Operations, Team Lead",4128 SDC - Product Support,product,devops
+stripe,Software Engineer,Global Operations,software,devops
+stripe,Software Engineer,Global Operations,software,devops
+stripe,"Software Engineer, Core Technology",8127 Core Infrastructure,software,devops
+stripe,"Software Engineer, Financial Business Insights",7420 Finance Systems,software,devops
+stripe,"Software Engineer, Payments",8516 Payments Global,software,product
+stripe,"Software Engineer, Resource Automation",Global Operations,software,devops
+stripe,"Software Engineer, Vulnerability Management",8611 Security Analytics,software,security
+stripe,"Software Engineer, Vulnerability Management",8611 Security Analytics,software,security
+stripe,"Staff Engineer, Compute Foundation",8125 Core Compute,software,devops
+stripe,"Team Lead, Quality Analyst, Product Support Operations",4128 SDC - Product Support,product,software
+stripe,Technical Operations Engineer,Global Operations,software,devops
+toast,"Engineering Manager 2, Real-Time Analytics",R & D : Engineering : Commerce,ml_data,software
+toast,"Senior Manager, Customer Care",Customer Success : Customer Care : Employee Cloud,devops,product
+toast,"Senior Software Engineer, Application Infrastructure",R & D : Cloud Service Infra : Platform Infrastructure,devops,software
+toast,Senior Software Engineer - Infrastructure,R & D : Cloud Service Infra : Platform Infrastructure,devops,software
+toast,"Senior Software Engineer, Vision AI",R & D : Engineering : Commerce,ml_data,software
+toast,"Staff/Senior Software Engineer, Voice AI Platform",R & D : Engineering : Commerce,ml_data,software
+toast,"Staff Software Engineer, Application Infrastructure",R & D : Cloud Service Infra : Infrastructure Services,devops,software
+toast,"Staff Software Engineer, Applied AI",R & D : Engineering : Shared,ml_data,software
+twilio,DevOps Engineer (Observability),Engineering,devops,software
+twilio,"Senior Director, Developer Relations",Developer Network,software,product
+twilio,Software Engineer (L3) Email,Engineering,software,devops
+twilio,"Software Engineer, Platform Access (L2)",Engineering,software,devops
+twilio,Sr Architect - Emerging Technologies,Engineering,software,ml_data
+twilio,Staff Software Engineer (L4),Engineering,software,devops
+vercel,"DevRel Engineer, Agentic Infrastructure",Engineering,devops,ml_data
+vercel,"FP&A Manager, Product",Finance,product,ml_data
+vercel,Head of Field Engineering Operations,Field Readiness,software,devops
+vercel,IT Systems Engineer,IT,devops,security
+vercel,"Member of Technical Staff, Financial Data",Engineering,software,devops
+vercel,"Software Engineer, Agent Auth",Engineering,software,security
+vercel,"Software Engineer, Agentic Infrastructure",Engineering,devops,software
+vercel,"Software Engineer, CDN",Engineering,software,devops
+vercel,"Software Engineer, CDN Content",Engineering,software,devops
+vercel,"Software Engineer, Compute",Engineering,software,devops
+vercel,"Software Engineer, Trust & Safety",Security R&D,software,security
+vercel,Workday Integrations Developer,People,software,devops
+palantir,Backend Software Engineer - Infrastructure,Dev,devops,software
+palantir,Backend Software Engineer - Infrastructure,Dev,devops,software
+palantir,"Backend Software Engineer - Infrastructure, Foundations",Dev,devops,software
+palantir,"Backend Software Engineer - Infrastructure, Foundations",Dev,devops,software
+palantir,Forward Deployed Infrastructure Engineer - UK Government,Delta,devops,software
+palantir,Forward Deployed Infrastructure Engineer - US Government,Delta,devops,software
+palantir,"Forward Deployed Infrastructure Engineer, New Grad - UK Government",Delta,devops,software
+palantir,"Forward Deployed Infrastructure Engineer, New Grad - US Government",Delta,devops,software
+palantir,Forward Deployed Site Reliability Engineer - US Government,Business Development,devops,software
+palantir,"Information Security Engineer, Internship",Information Security,security,software
+palantir,Operations Analyst - US Government Security,Business Development,security,software
+palantir,Platform Engineer - Identity Infrastructure,Information Security,devops,security
+palantir,Platform Engineer - Identity Infrastructure,Information Security,devops,security
+palantir,Platform Intelligence Engineer,Product Development,software,ml_data
+palantir,Production Engineer - Database Operations,Product Development,software,devops
+palantir,Security Systems Engineer,Global Security and Investigations,security,software
+palantir,Senior Backend Software Engineer - Infrastructure,Dev,devops,software
+palantir,"Senior Software Engineer, Network Infrastructure",Dev,devops,software
+palantir,"Senior Software Engineer, Substrate",Dev,software,devops
+palantir,Site Reliability Operations Analyst,Business Development,devops,software
+palantir,Site Reliability Operations Analyst - Commercial,Mission Operations,devops,software
+palantir,Site Reliability Operations Analyst - UK Government,Business Development,devops,software
+palantir,"Software Engineer - Applied AI, Defense Applications",Dev,ml_data,software
+palantir,"Software Engineer, Internship - Infrastructure",Dev,devops,software
+palantir,"Software Engineer, Internship - Infrastructure",Dev,devops,software
+palantir,"Software Engineer, Internship - Production Infrastructure",Dev,devops,software
+palantir,"Software Engineer, Internship - Sovereign AI Systems",Dev,ml_data,software
+palantir,"Software Engineer, New Grad - Infrastructure",Dev,devops,software
+palantir,"Software Engineer, New Grad - Infrastructure",Dev,devops,software
+palantir,"Software Engineer, New Grad - Production Infrastructure",Dev,devops,software
+spotify,Director of Engineering - Content Platform (Catalog),Engineering,software,design
+spotify,Senior Data Engineer - Data Platform,Engineering,ml_data,software
+spotify,Staff Engineer - Content Platform,Engineering,software,devops
+spotify,State and Local Government Affairs Manager,Data and Analytics,ml_data,product
+wealthfront,Client Services Representative,Product Support,product,software
+wealthfront,Software Engineer – DevOps Platform,Engineering,devops,software
