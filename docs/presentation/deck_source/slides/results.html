@@ -1,0 +1,15 @@
+<section id="results">
+<p class="eyebrow">RESULTS</p>
+<h2>Macro-F1 0.71 against a 0.11 baseline</h2>
+<table>
+<tr><th>Model</th><th style="text-align:right">Macro-F1</th><th style="text-align:right">Accuracy</th></tr>
+<tr><td>Majority class</td><td class="num">0.11</td><td class="num">0.50</td></tr>
+<tr><td>TF-IDF 300 + logistic regression</td><td class="num">0.65</td><td class="num">0.66</td></tr>
+<tr><td>TF-IDF 3000 + naive Bayes</td><td class="num">0.55</td><td class="num">0.69</td></tr>
+<tr><td>TF-IDF 3000 + random forest</td><td class="num">0.70</td><td class="num">0.76</td></tr>
+<tr><td>TF-IDF 3000 + linear SVM</td><td class="num">0.71</td><td class="num">0.74</td></tr>
+<tr class="win"><td>TF-IDF 3000 + logistic regression (final)</td><td class="num">0.71</td><td class="num">0.72</td></tr>
+</table>
+<p class="foot">Full table: results/model_comparison.csv · 5-fold grouped by company</p>
+<aside>Bigger vocabulary helped most, from 0.65 to 0.71. SVM and logistic regression are a tie within noise. Random forest has the best accuracy but lower macro-F1 because it favors the big class.</aside>
+</section>

@@ -1,0 +1,12 @@
+<section id="model">
+<p class="eyebrow">MODEL</p>
+<h2>TF-IDF features and a linear classifier</h2>
+<div class="row">
+<div class="card"><h3>Features</h3><p>Words and word pairs, English stop words removed, 3,000 terms, sublinear tf, TF-IDF weights.</p></div>
+<div class="card"><h3>Classifiers compared</h3><p>Logistic regression, linear SVM, naive Bayes, random forest.</p></div>
+<div class="card"><h3>Reducers compared</h3><p>None, chi-square selection, truncated SVD. Vocabulary of 300 versus 3,000.</p></div>
+</div>
+<p style="margin-top:48px">Final model: logistic regression with balanced class weights, trained on all 3,118 postings.</p>
+<p class="foot">Code: code/model.py · code/final_eval_export.py</p>
+<aside>Keep it simple: text becomes weighted word counts, a linear model scores each role. We tried several options and picked by macro-F1. Logistic regression and SVM tie, we chose logistic regression because it gives probabilities for the demo.</aside>
+</section>

@@ -1,5 +1,7 @@
 # Presentation notes (for the presenter)
 
+Slides with per-slide speaker notes: `docs/presentation/SLIDES_AND_NOTES.md`. PDF: `docs/presentation/final_deck.pdf`.
+
 Final deck slides in order, with what to say. About 10 minutes plus demo.
 
 1. **Title.** "We scraped real job postings, built our own dataset, and trained a model that reads a posting and tells you which tech role it is."
@@ -12,7 +14,7 @@ Final deck slides in order, with what to say. About 10 minutes plus demo.
 8. **Evaluation.** Test on companies the model has never seen (GroupKFold by company). Metric is macro-F1 because software is half the data.
 9. **Results.** Majority baseline 0.11. Final logistic regression 0.71 macro-F1, 72% accuracy. SVM is the same within noise.
 10. **Per class and errors.** Design and product are easy (0.88, 0.82). Devops is hard (0.36) because it overlaps with software. Show the confusion matrix.
-11. **Demo.** Live site, see the demo script in PROJECT_NOTES.md. Model runs in the browser.
+11. **Demo.** Live site, see the demo script in PROJECT_NOTES.md. Pick skills, click Find roles, show the titles and missing skills. Runs in the browser.
 12. **Limitations and future work.** 43 companies, rule labels, one snapshot. Next: hand labels, more companies, transformer.
 
 ## Likely questions

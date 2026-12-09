@@ -1,0 +1,12 @@
+<section id="data">
+<p class="eyebrow">DATASET · COLLECTION</p>
+<h2>Public APIs, one snapshot, 43 companies</h2>
+<div class="row">
+<div class="card"><p class="big">8,859</p><p>raw postings from Greenhouse and Lever job boards</p></div>
+<div class="card"><p class="big">43</p><p>companies with usable postings</p></div>
+<div class="card"><p class="big">2026-11-16</p><p>date of the snapshot, saved as raw JSON</p></div>
+</div>
+<p style="margin-top:48px">Endpoints: boards-api.greenhouse.io (content=true) and api.lever.co/v0/postings. No login, no scraping of rendered pages.</p>
+<p class="foot">Code: code/collect.py · company list in code/companies.txt</p>
+<aside>collect.py reads company slugs and calls the two public APIs. Needs open internet, so it was run locally in Terminal. Be honest: the proposal said 100+ companies, we ended with 43 that returned data.</aside>
+</section>

@@ -1,0 +1,13 @@
+<section id="clean">
+<p class="eyebrow">DATASET · CLEANING</p>
+<h2>From 8,859 raw postings to 3,118 tech postings</h2>
+<table>
+<tr><th>Step</th><th>What it does</th><th style="text-align:right">Left</th></tr>
+<tr><td>Normalize</td><td>Unescape and strip HTML, one schema for both sources</td><td class="num">8,859</td></tr>
+<tr><td>Deduplicate</td><td>Same company, title and text, listed once per location</td><td class="num">7,440</td></tr>
+<tr><td>Remove non-tech</td><td>Sales, recruiting, support, finance and similar</td><td class="num">3,118</td></tr>
+</table>
+<p style="margin-top:40px">Software 1,549 · ml_data 596 · product 363 · devops 232 · security 216 · design 162</p>
+<p class="foot">Code: code/build_dataset.py · data/jobs_tech.csv.gz</p>
+<aside>Greenhouse content is HTML escaped, so it needs unescaping first. Duplicates are the same posting repeated for each office. The class counts at the bottom show the imbalance: software is about half the data.</aside>
+</section>

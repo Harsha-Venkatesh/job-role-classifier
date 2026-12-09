@@ -1,0 +1,11 @@
+<section id="labels" class="dark">
+<p class="eyebrow">DATASET · LABELS</p>
+<h2>Role labels come from title rules, then an audit</h2>
+<div class="row">
+<div class="card" style="background:#16263d;border-color:#2a3d5a"><h3 style="color:var(--amber)">Rules</h3><p style="color:var(--mist)">Keyword patterns on the job title, then the department. First match wins. Non-tech patterns are checked first.</p></div>
+<div class="card" style="background:#16263d;border-color:#2a3d5a"><h3 style="color:var(--amber)">Audit</h3><p style="color:var(--mist)">110 random labels reviewed. About 81% were right. Most errors were sales or support jobs matching a tech word.</p></div>
+<div class="card" style="background:#16263d;border-color:#2a3d5a"><h3 style="color:var(--amber)">Fix</h3><p style="color:var(--mist)">Rules rewritten and the dataset rebuilt. The review was done by Claude as a proxy for a hand check.</p></div>
+</div>
+<p class="foot">Labels are rules, not human annotation. This limits what the score can mean.</p>
+<aside>Say clearly: the labels are rule based. The audit was done by Claude, not by us, so treat 81 percent as an estimate. Future work is a hand labeled test set.</aside>
+</section>

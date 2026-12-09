@@ -1,0 +1,25 @@
+<section id="errors">
+<p class="eyebrow">ERROR ANALYSIS</p>
+<h2>Design and product are easy, devops is hard</h2>
+<div class="row" style="gap:48px">
+<div style="flex:1">
+<table>
+<tr><th>Role</th><th style="text-align:right">F1</th></tr>
+<tr><td>design</td><td class="num">0.88</td></tr>
+<tr><td>product</td><td class="num">0.82</td></tr>
+<tr><td>software</td><td class="num">0.75</td></tr>
+<tr><td>ml_data</td><td class="num">0.73</td></tr>
+<tr><td>security</td><td class="num">0.73</td></tr>
+<tr class="win"><td>devops</td><td class="num">0.36</td></tr>
+</table>
+</div>
+<div style="flex:1">
+<h3>Biggest confusions</h3>
+<p>Software predicted as devops: 224 postings.</p>
+<p style="margin-top:14px">Software predicted as ml_data: 174.</p>
+<p style="margin-top:14px">Devops predicted as software: 91.</p>
+<p style="margin-top:28px">Backend postings often mention cloud, Kubernetes or data pipelines, so devops text overlaps with software. Some errors are the title rule being wrong, not the model.</p>
+</div></div>
+<p class="foot">results/confusion_matrix.csv · results/errors.csv</p>
+<aside>Devops has few examples (232) and heavy overlap with backend text. Also remind that labels are title rules, so some model errors are label errors.</aside>
+</section>

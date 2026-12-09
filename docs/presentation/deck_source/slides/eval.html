@@ -1,0 +1,10 @@
+<section id="eval">
+<p class="eyebrow">EVALUATION</p>
+<h2>Tested on companies the model has never seen</h2>
+<div class="row">
+<div class="card"><h3>Grouped by company</h3><p>5-fold cross-validation where each fold holds out whole companies. Postings from one company share boilerplate, and a random split would leak it.</p></div>
+<div class="card"><h3>Macro-F1</h3><p>Average of per-class F1. Software is half the data, so plain accuracy would hide weak classes.</p></div>
+<div class="card"><h3>Baseline</h3><p>Always predicting software gives 0.50 accuracy but only 0.11 macro-F1.</p></div>
+</div>
+<aside>This is the most important methodological point. If someone asks why the score is not higher, the answer is that we test on unseen companies, which is the harder and more honest setting.</aside>
+</section>
