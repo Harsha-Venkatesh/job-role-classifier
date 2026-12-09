@@ -41,7 +41,6 @@ textarea{width:100%;height:200px;padding:14px;border:1.5px solid var(--line);bor
 </style></head><body>
 <header><h1>What roles fit my skills?</h1>
 <p>Pick the skills you have. The model ranks six tech roles by fit, suggests job titles to search for, and shows real postings that match, with the skills you would still need. Runs in your browser.</p></header>
-<div class="tabs"><button class="tab on" data-t="adv">Find my roles</button><button class="tab" data-t="jd">Check a job description</button></div>
 <main>
 <section id="adv" class="grid" style="align-items:start">
  <div class="panel">
@@ -54,15 +53,9 @@ textarea{width:100%;height:200px;padding:14px;border:1.5px solid var(--line);bor
  </div>
  <div id="out"><div class="panel empty">Select a few skills on the left.<br>Your best-fit roles will appear here.</div></div>
 </section>
-<section id="jd" hidden>
- <div class="panel"><h2>Paste a job description</h2><p class="hint">The text model reads the posting and guesses which role it is.</p>
- <textarea id="jt" placeholder="Paste a job posting..."></textarea>
- <div class="btnrow"><button class="go" id="jgo">Classify posting</button></div>
- <div id="jres" style="margin-top:18px"></div></div>
-</section>
 <p class="note">Models trained on 3,118 public postings from 43 companies (Greenhouse and Lever, snapshot 2026-11-16). Role labels come from title rules, so suggestions reflect how these companies name jobs. Skill-based fit is a rough guide (macro-F1 0.48, true role in the top 3 for 90% of postings), not career advice. Listed postings are from that snapshot and may be closed.</p>
 </main>
-<script src="advisor.js"></script><script src="model.js"></script>
+<script src="advisor.js"></script>
 <script>
 const GROUPS={"Languages":["python","java","javascript","typescript","c++","rust","scala","kotlin","swift","sql"],
 "Web and mobile":["react","ios","android","api","microservices"],
@@ -78,8 +71,8 @@ product:["Product Manager","Technical Product Manager","Associate Product Manage
 design:["Product Designer","UX Designer","UX Researcher","Interaction Designer"]};
 const PRESET={ml:["python","pytorch","machine learning","llm","sql"],be:["java","api","microservices","postgres","docker"],ops:["aws","kubernetes","terraform","linux","ci/cd"],ux:["figma","user research","prototyping"]};
 const LABEL={ml_data:"ML and data",software:"Software engineering",devops:"DevOps and infrastructure",security:"Security",product:"Product management",design:"Design"};
-let A,P,M;const sel=new Set();
-Promise.all([fetch("advisor.json").then(r=>r.json()),fetch("postings.json").then(r=>r.json()),fetch("model.json").then(r=>r.json())]).then(([a,p,m])=>{A=a;P=p;M=m;draw();});
+let A,P;const sel=new Set();
+Promise.all([fetch("advisor.json").then(r=>r.json()),fetch("postings.json").then(r=>r.json())]).then(([a,p])=>{A=a;P=p;draw();});
 const $=id=>document.getElementById(id);
 function draw(){ // chips
  const known=new Set(A.skills),extra=[...sel].filter(s=>!known.has(s));
@@ -108,8 +101,4 @@ function render(){
   ${js.length?js.map(j=>`<div class="job"><div><a href="${j.p.u}" target="_blank" rel="noopener">${j.p.t}</a><small>${j.p.c}${j.p.y?` · ${j.p.y}+ yrs`:''}</small>${j.missing.length?`<div style="margin-top:4px"><small style="display:inline">To add:</small> ${j.missing.slice(0,5).map(m=>`<span class="tag miss">${m}</span>`).join("")}</div>`:`<div style="margin-top:4px"><span class="tag">you have every skill we detect</span></div>`}</div><span class="fit">${Math.round(j.score*100)}% skills</span></div>`).join(""):'<p class="hint">No close postings. Add more skills.</p>'}
   </div>`}).join("");
 }
-document.querySelectorAll(".tab").forEach(t=>t.onclick=()=>{document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("on",x===t));$("adv").hidden=t.dataset.t!=="adv";$("jd").hidden=t.dataset.t!=="jd";});
-$("jgo").onclick=()=>{if(!M||!$("jt").value.trim())return;const r=RolePredictor.predict(M,$("jt").value);
- const ord=r.classes.map((_,i)=>i).sort((a,b)=>r.proba[b]-r.proba[a]);
- $("jres").innerHTML=`<h2>Looks like: ${LABEL[r.classes[r.best]]} (${Math.round(r.proba[r.best]*100)}%)</h2>`+ord.map(i=>`<div class="bar"><b>${r.classes[i]}</b><div class="track" style="margin:0"><div class="fill" style="width:${r.proba[i]*100}%"></div></div><span>${Math.round(r.proba[i]*100)}%</span></div>`).join("")+`<div class="lbl">Words pushing toward this role</div>`+r.top.map(c=>`<span class="tag">${c[0]}</span>`).join("");};
 </script></body></html>
