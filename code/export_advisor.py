@@ -13,7 +13,7 @@ web = pathlib.Path(a.web)
 df = pd.read_csv(a.data)
 X = matrix(df["description"])
 F = feats(X, df["years_min"].to_numpy(dtype=float))
-clf = LogisticRegression(C=0.3, class_weight="balanced", max_iter=3000).fit(F, df["role"])
+clf = LogisticRegression(C=0.3, class_weight="balanced", max_iter=3000).fit(X, df["role"])  # skills only, no years
 
 LEVEL = re.compile(r"\b(senior|sr\.?|staff|principal|lead|junior|jr\.?|associate|intern|manager|head of|i{1,3}|iv|v|\d)\b|[,(\-].*$", re.I)
 def norm(t):

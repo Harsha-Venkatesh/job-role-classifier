@@ -47,13 +47,11 @@ textarea{width:100%;height:200px;padding:14px;border:1.5px solid var(--line);bor
   <h2>Your skills</h2><p class="hint">Tap to select. Type to add one that is not listed.</p>
   <input type="text" id="free" placeholder="e.g. pytorch, k8s, figma, a/b testing (press Enter)">
   <div id="chips"></div>
-  <div class="yrs"><span>Years of experience</span><span id="yv">2</span></div>
-  <input type="range" id="yrs" min="0" max="10" value="2">
   <div class="btnrow"><button class="ghost" data-p="ml">Try: ML person</button><button class="ghost" data-p="be">Try: backend dev</button><button class="ghost" data-p="ops">Try: infra</button><button class="ghost" data-p="ux">Try: designer</button><button class="ghost" id="clear">Clear</button></div>
  </div>
  <div id="out"><div class="panel empty">Select a few skills on the left.<br>Your best-fit roles will appear here.</div></div>
 </section>
-<p class="note">Models trained on 3,118 public postings from 43 companies (Greenhouse and Lever, snapshot 2026-11-16). Role labels come from title rules, so suggestions reflect how these companies name jobs. Skill-based fit is a rough guide (macro-F1 0.48, true role in the top 3 for 90% of postings), not career advice. Listed postings are from that snapshot and may be closed.</p>
+<p class="note">Models trained on 3,118 public postings from 43 companies (Greenhouse and Lever, snapshot 2026-11-16). Role labels come from title rules, so suggestions reflect how these companies name jobs. Skill-based fit is a rough guide, not career advice. Listed postings are from that snapshot and may be closed.</p>
 </main>
 <script src="advisor.js"></script>
 <script>
@@ -84,14 +82,13 @@ function toggle(s){sel.has(s)?sel.delete(s):sel.add(s);draw();render();}
 $("free").addEventListener("keydown",e=>{if(e.key!=="Enter")return;
  for(let raw of e.target.value.split(",")){let s=raw.trim().toLowerCase();s=A.aliases[s]||s;if(A.skills.includes(s))sel.add(s);}
  e.target.value="";draw();render();});
-$("yrs").oninput=()=>{$("yv").textContent=$("yrs").value+($("yrs").value==10?"+":"");render();};
 $("clear").onclick=()=>{sel.clear();draw();render();};
 document.querySelectorAll("[data-p]").forEach(b=>b.onclick=()=>{sel.clear();PRESET[b.dataset.p].forEach(s=>sel.add(s));draw();render();});
 function render(){
  if(!A)return;
  if(!sel.size){$("out").innerHTML='<div class="panel empty">Select a few skills on the left.<br>Your best-fit roles will appear here.</div>';return;}
- const yrs=+$("yrs").value,ranked=Advisor.rank(A,sel,yrs),top=ranked.slice(0,3).filter((r,i)=>i===0||r.p>=0.05);
- const roles=new Set(top.map(r=>r.role)),jobs=Advisor.match(A,P,sel,yrs,roles,40);
+ const ranked=Advisor.rank(A,sel),top=ranked.slice(0,3).filter((r,i)=>i===0||r.p>=0.05);
+ const roles=new Set(top.map(r=>r.role)),jobs=Advisor.match(A,P,sel,roles,40);
  $("out").innerHTML=top.map((r,n)=>{
   const js=jobs.filter(j=>j.p.r===r.role).slice(0,4);
   return `<div class="role ${n?'':'first'}"><div class="rh"><span class="rn">${n?'':'Best fit: '}${LABEL[r.role]}</span><span class="rp">${Math.round(r.p*100)}%</span></div>
